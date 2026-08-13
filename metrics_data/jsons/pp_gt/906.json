@@ -1,0 +1,2387 @@
+{
+    "page_id": "img_906",
+    "column_names": {
+        "ocr": [
+            "négatif",
+            "positif",
+            "sujet",
+            "no_invent",
+            "dim_posifif",
+            "dim_film",
+            "dim_plaque",
+            "dim_diapositive",
+            "auteur",
+            "date",
+            "facture",
+            "nom"
+        ],
+        "ground_truth": [
+            "﻿négatif",
+            "positif",
+            "sujet",
+            "no_invent",
+            "dim_posifif",
+            "dim_film",
+            "dim_plaque",
+            "dim_diapositive",
+            "auteur",
+            "date",
+            "facture",
+            "nom"
+        ]
+    },
+    "cells": [
+        {
+            "cell_id": "R0C0",
+            "row_index": 0,
+            "col_index": 0,
+            "ocr_text": "7088",
+            "ground_truth": "7088"
+        },
+        {
+            "cell_id": "R0C1",
+            "row_index": 0,
+            "col_index": 1,
+            "ocr_text": "20946",
+            "ground_truth": "20946"
+        },
+        {
+            "cell_id": "R0C2",
+            "row_index": 0,
+            "col_index": 2,
+            "ocr_text": "Paysage (alpestre) (par PETRI?)",
+            "ground_truth": "Paysage (alpestre) (par PETRI?)"
+        },
+        {
+            "cell_id": "R0C3",
+            "row_index": 0,
+            "col_index": 3,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R0C4",
+            "row_index": 0,
+            "col_index": 4,
+            "ocr_text": "(13X18)",
+            "ground_truth": "(13X18)"
+        },
+        {
+            "cell_id": "R0C5",
+            "row_index": 0,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R0C6",
+            "row_index": 0,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R0C7",
+            "row_index": 0,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R0C8",
+            "row_index": 0,
+            "col_index": 8,
+            "ocr_text": "Alb. Biwer",
+            "ground_truth": "Alb. Biwer"
+        },
+        {
+            "cell_id": "R0C9",
+            "row_index": 0,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R0C10",
+            "row_index": 0,
+            "col_index": 10,
+            "ocr_text": "28.1.1966 auteur Museo",
+            "ground_truth": "28.01.1966"
+        },
+        {
+            "cell_id": "R0C11",
+            "row_index": 0,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "auteur Musée"
+        },
+        {
+            "cell_id": "R1C0",
+            "row_index": 1,
+            "col_index": 0,
+            "ocr_text": "7089",
+            "ground_truth": "7089"
+        },
+        {
+            "cell_id": "R1C1",
+            "row_index": 1,
+            "col_index": 1,
+            "ocr_text": "20947",
+            "ground_truth": "20947"
+        },
+        {
+            "cell_id": "R1C2",
+            "row_index": 1,
+            "col_index": 2,
+            "ocr_text": "\" \"?)",
+            "ground_truth": "\" (\"?)"
+        },
+        {
+            "cell_id": "R1C3",
+            "row_index": 1,
+            "col_index": 3,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R1C4",
+            "row_index": 1,
+            "col_index": 4,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R1C5",
+            "row_index": 1,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R1C6",
+            "row_index": 1,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R1C7",
+            "row_index": 1,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R1C8",
+            "row_index": 1,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R1C9",
+            "row_index": 1,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R1C10",
+            "row_index": 1,
+            "col_index": 10,
+            "ocr_text": "// 4",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R1C11",
+            "row_index": 1,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R2C0",
+            "row_index": 2,
+            "col_index": 0,
+            "ocr_text": "7090",
+            "ground_truth": "7090"
+        },
+        {
+            "cell_id": "R2C1",
+            "row_index": 2,
+            "col_index": 1,
+            "ocr_text": "20948",
+            "ground_truth": "20948"
+        },
+        {
+            "cell_id": "R2C2",
+            "row_index": 2,
+            "col_index": 2,
+            "ocr_text": "Vue d'un port?",
+            "ground_truth": "Vue d'un port?"
+        },
+        {
+            "cell_id": "R2C3",
+            "row_index": 2,
+            "col_index": 3,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R2C4",
+            "row_index": 2,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R2C5",
+            "row_index": 2,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R2C6",
+            "row_index": 2,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R2C7",
+            "row_index": 2,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R2C8",
+            "row_index": 2,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R2C9",
+            "row_index": 2,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R2C10",
+            "row_index": 2,
+            "col_index": 10,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R2C11",
+            "row_index": 2,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R3C0",
+            "row_index": 3,
+            "col_index": 0,
+            "ocr_text": "7091",
+            "ground_truth": "7091"
+        },
+        {
+            "cell_id": "R3C1",
+            "row_index": 3,
+            "col_index": 1,
+            "ocr_text": "20949",
+            "ground_truth": "20949"
+        },
+        {
+            "cell_id": "R3C2",
+            "row_index": 3,
+            "col_index": 2,
+            "ocr_text": "Jean Jacoby: (Scène de) pugilat. Eau-förte",
+            "ground_truth": "Jean Jacoby: (Scène de) pugilat. Eau-forte"
+        },
+        {
+            "cell_id": "R3C3",
+            "row_index": 3,
+            "col_index": 3,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R3C4",
+            "row_index": 3,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R3C5",
+            "row_index": 3,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R3C6",
+            "row_index": 3,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R3C7",
+            "row_index": 3,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R3C8",
+            "row_index": 3,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R3C9",
+            "row_index": 3,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R3C10",
+            "row_index": 3,
+            "col_index": 10,
+            "ocr_text": "./. 12.1.",
+            "ground_truth": "12.1."
+        },
+        {
+            "cell_id": "R3C11",
+            "row_index": 3,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R4C0",
+            "row_index": 4,
+            "col_index": 0,
+            "ocr_text": "7092",
+            "ground_truth": "7092"
+        },
+        {
+            "cell_id": "R4C1",
+            "row_index": 4,
+            "col_index": 1,
+            "ocr_text": "20950",
+            "ground_truth": "20950"
+        },
+        {
+            "cell_id": "R4C2",
+            "row_index": 4,
+            "col_index": 2,
+            "ocr_text": "Falkner: Maternité",
+            "ground_truth": "Falkner: Maternité"
+        },
+        {
+            "cell_id": "R4C3",
+            "row_index": 4,
+            "col_index": 3,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R4C4",
+            "row_index": 4,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R4C5",
+            "row_index": 4,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R4C6",
+            "row_index": 4,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R4C7",
+            "row_index": 4,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R4C8",
+            "row_index": 4,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R4C9",
+            "row_index": 4,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R4C10",
+            "row_index": 4,
+            "col_index": 10,
+            "ocr_text": "\" //",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R4C11",
+            "row_index": 4,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R5C0",
+            "row_index": 5,
+            "col_index": 0,
+            "ocr_text": "7093",
+            "ground_truth": "7093"
+        },
+        {
+            "cell_id": "R5C1",
+            "row_index": 5,
+            "col_index": 1,
+            "ocr_text": "20951",
+            "ground_truth": "20951"
+        },
+        {
+            "cell_id": "R5C2",
+            "row_index": 5,
+            "col_index": 2,
+            "ocr_text": "P. Kellen: portrait de l'artiste",
+            "ground_truth": "P. Kellen: portrait de l'artiste"
+        },
+        {
+            "cell_id": "R5C3",
+            "row_index": 5,
+            "col_index": 3,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R5C4",
+            "row_index": 5,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R5C5",
+            "row_index": 5,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R5C6",
+            "row_index": 5,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R5C7",
+            "row_index": 5,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R5C8",
+            "row_index": 5,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R5C9",
+            "row_index": 5,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R5C10",
+            "row_index": 5,
+            "col_index": 10,
+            "ocr_text": "1/ 1",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R5C11",
+            "row_index": 5,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R6C0",
+            "row_index": 6,
+            "col_index": 0,
+            "ocr_text": "7094",
+            "ground_truth": "7094"
+        },
+        {
+            "cell_id": "R6C1",
+            "row_index": 6,
+            "col_index": 1,
+            "ocr_text": "20952",
+            "ground_truth": "20952"
+        },
+        {
+            "cell_id": "R6C2",
+            "row_index": 6,
+            "col_index": 2,
+            "ocr_text": "Mett Hoffmann: Portrait de l'artiste?",
+            "ground_truth": "Mett Hoffmann: Portrait de l'artiste?"
+        },
+        {
+            "cell_id": "R6C3",
+            "row_index": 6,
+            "col_index": 3,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R6C4",
+            "row_index": 6,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R6C5",
+            "row_index": 6,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R6C6",
+            "row_index": 6,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R6C7",
+            "row_index": 6,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R6C8",
+            "row_index": 6,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R6C9",
+            "row_index": 6,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R6C10",
+            "row_index": 6,
+            "col_index": 10,
+            "ocr_text": "4 \"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R6C11",
+            "row_index": 6,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R7C0",
+            "row_index": 7,
+            "col_index": 0,
+            "ocr_text": "7095",
+            "ground_truth": "7095"
+        },
+        {
+            "cell_id": "R7C1",
+            "row_index": 7,
+            "col_index": 1,
+            "ocr_text": "20953",
+            "ground_truth": "20953"
+        },
+        {
+            "cell_id": "R7C2",
+            "row_index": 7,
+            "col_index": 2,
+            "ocr_text": "\" \"",
+            "ground_truth": "\": \""
+        },
+        {
+            "cell_id": "R7C3",
+            "row_index": 7,
+            "col_index": 3,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R7C4",
+            "row_index": 7,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R7C5",
+            "row_index": 7,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R7C6",
+            "row_index": 7,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R7C7",
+            "row_index": 7,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R7C8",
+            "row_index": 7,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R7C9",
+            "row_index": 7,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R7C10",
+            "row_index": 7,
+            "col_index": 10,
+            "ocr_text": "\" \"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R7C11",
+            "row_index": 7,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R8C0",
+            "row_index": 8,
+            "col_index": 0,
+            "ocr_text": "7096",
+            "ground_truth": "7096"
+        },
+        {
+            "cell_id": "R8C1",
+            "row_index": 8,
+            "col_index": 1,
+            "ocr_text": "20954",
+            "ground_truth": "20954"
+        },
+        {
+            "cell_id": "R8C2",
+            "row_index": 8,
+            "col_index": 2,
+            "ocr_text": "\" \" de femme",
+            "ground_truth": "\": \" de femme"
+        },
+        {
+            "cell_id": "R8C3",
+            "row_index": 8,
+            "col_index": 3,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R8C4",
+            "row_index": 8,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R8C5",
+            "row_index": 8,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R8C6",
+            "row_index": 8,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R8C7",
+            "row_index": 8,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R8C8",
+            "row_index": 8,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R8C9",
+            "row_index": 8,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R8C10",
+            "row_index": 8,
+            "col_index": 10,
+            "ocr_text": "1 6",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R8C11",
+            "row_index": 8,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R9C0",
+            "row_index": 9,
+            "col_index": 0,
+            "ocr_text": "7097",
+            "ground_truth": "7097"
+        },
+        {
+            "cell_id": "R9C1",
+            "row_index": 9,
+            "col_index": 1,
+            "ocr_text": "20955",
+            "ground_truth": "20955"
+        },
+        {
+            "cell_id": "R9C2",
+            "row_index": 9,
+            "col_index": 2,
+            "ocr_text": "Ed Weber: Homme assis. Croquis.",
+            "ground_truth": "Ed Weber: Homme assis. Croquis."
+        },
+        {
+            "cell_id": "R9C3",
+            "row_index": 9,
+            "col_index": 3,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R9C4",
+            "row_index": 9,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R9C5",
+            "row_index": 9,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R9C6",
+            "row_index": 9,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R9C7",
+            "row_index": 9,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R9C8",
+            "row_index": 9,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R9C9",
+            "row_index": 9,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R9C10",
+            "row_index": 9,
+            "col_index": 10,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R9C11",
+            "row_index": 9,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R10C0",
+            "row_index": 10,
+            "col_index": 0,
+            "ocr_text": "7098",
+            "ground_truth": "7098"
+        },
+        {
+            "cell_id": "R10C1",
+            "row_index": 10,
+            "col_index": 1,
+            "ocr_text": "20956",
+            "ground_truth": "20956"
+        },
+        {
+            "cell_id": "R10C2",
+            "row_index": 10,
+            "col_index": 2,
+            "ocr_text": "Adelaïde-Marie, princesse d'Anhalt-Dessau, 1857.",
+            "ground_truth": "Adelaïde-Marie, princesse d'Anhalt-Dessau, 1857."
+        },
+        {
+            "cell_id": "R10C3",
+            "row_index": 10,
+            "col_index": 3,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R10C4",
+            "row_index": 10,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R10C5",
+            "row_index": 10,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R10C6",
+            "row_index": 10,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R10C7",
+            "row_index": 10,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R10C8",
+            "row_index": 10,
+            "col_index": 8,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R10C9",
+            "row_index": 10,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R10C10",
+            "row_index": 10,
+            "col_index": 10,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R10C11",
+            "row_index": 10,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R11C0",
+            "row_index": 11,
+            "col_index": 0,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R11C1",
+            "row_index": 11,
+            "col_index": 1,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R11C2",
+            "row_index": 11,
+            "col_index": 2,
+            "ocr_text": "duchesse de Nassau : Scène champêtre. Dessin",
+            "ground_truth": "duchesse de Nassau : Scène champêtre. Dessin"
+        },
+        {
+            "cell_id": "R11C3",
+            "row_index": 11,
+            "col_index": 3,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R11C4",
+            "row_index": 11,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R11C5",
+            "row_index": 11,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R11C6",
+            "row_index": 11,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R11C7",
+            "row_index": 11,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R11C8",
+            "row_index": 11,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R11C9",
+            "row_index": 11,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R11C10",
+            "row_index": 11,
+            "col_index": 10,
+            "ocr_text": "4 28.1.",
+            "ground_truth": "28.1."
+        },
+        {
+            "cell_id": "R11C11",
+            "row_index": 11,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R12C0",
+            "row_index": 12,
+            "col_index": 0,
+            "ocr_text": "7099",
+            "ground_truth": "7099"
+        },
+        {
+            "cell_id": "R12C1",
+            "row_index": 12,
+            "col_index": 1,
+            "ocr_text": "20957",
+            "ground_truth": "20957"
+        },
+        {
+            "cell_id": "R12C2",
+            "row_index": 12,
+            "col_index": 2,
+            "ocr_text": "L. Fiedler: Descente du Grund (Brédewé) 1897.",
+            "ground_truth": "L. Fiedler: Descente du Grund (Brédewé) 1897."
+        },
+        {
+            "cell_id": "R12C3",
+            "row_index": 12,
+            "col_index": 3,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R12C4",
+            "row_index": 12,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R12C5",
+            "row_index": 12,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R12C6",
+            "row_index": 12,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R12C7",
+            "row_index": 12,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R12C8",
+            "row_index": 12,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R12C9",
+            "row_index": 12,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R12C10",
+            "row_index": 12,
+            "col_index": 10,
+            "ocr_text": "the 4",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R12C11",
+            "row_index": 12,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R13C0",
+            "row_index": 13,
+            "col_index": 0,
+            "ocr_text": "7100",
+            "ground_truth": "7100"
+        },
+        {
+            "cell_id": "R13C1",
+            "row_index": 13,
+            "col_index": 1,
+            "ocr_text": "20958",
+            "ground_truth": "20958"
+        },
+        {
+            "cell_id": "R13C2",
+            "row_index": 13,
+            "col_index": 2,
+            "ocr_text": "A.v. Wayser. Pavots",
+            "ground_truth": "A.v. Wayser. Pavots"
+        },
+        {
+            "cell_id": "R13C3",
+            "row_index": 13,
+            "col_index": 3,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R13C4",
+            "row_index": 13,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R13C5",
+            "row_index": 13,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R13C6",
+            "row_index": 13,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R13C7",
+            "row_index": 13,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R13C8",
+            "row_index": 13,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R13C9",
+            "row_index": 13,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R13C10",
+            "row_index": 13,
+            "col_index": 10,
+            "ocr_text": "0 \"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R13C11",
+            "row_index": 13,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R14C0",
+            "row_index": 14,
+            "col_index": 0,
+            "ocr_text": "7101",
+            "ground_truth": "7101"
+        },
+        {
+            "cell_id": "R14C1",
+            "row_index": 14,
+            "col_index": 1,
+            "ocr_text": "20959",
+            "ground_truth": "20959"
+        },
+        {
+            "cell_id": "R14C2",
+            "row_index": 14,
+            "col_index": 2,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R14C3",
+            "row_index": 14,
+            "col_index": 3,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R14C4",
+            "row_index": 14,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R14C5",
+            "row_index": 14,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R14C6",
+            "row_index": 14,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R14C7",
+            "row_index": 14,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R14C8",
+            "row_index": 14,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R14C9",
+            "row_index": 14,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R14C10",
+            "row_index": 14,
+            "col_index": 10,
+            "ocr_text": "\" \"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R14C11",
+            "row_index": 14,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R15C0",
+            "row_index": 15,
+            "col_index": 0,
+            "ocr_text": "7102",
+            "ground_truth": "7102"
+        },
+        {
+            "cell_id": "R15C1",
+            "row_index": 15,
+            "col_index": 1,
+            "ocr_text": "20960",
+            "ground_truth": "20960"
+        },
+        {
+            "cell_id": "R15C2",
+            "row_index": 15,
+            "col_index": 2,
+            "ocr_text": "Les 3 Grâces? Ébauche au fusain?",
+            "ground_truth": "Les 3 Grâces? Ébauche au fusain?"
+        },
+        {
+            "cell_id": "R15C3",
+            "row_index": 15,
+            "col_index": 3,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R15C4",
+            "row_index": 15,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R15C5",
+            "row_index": 15,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R15C6",
+            "row_index": 15,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R15C7",
+            "row_index": 15,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R15C8",
+            "row_index": 15,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R15C9",
+            "row_index": 15,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R15C10",
+            "row_index": 15,
+            "col_index": 10,
+            "ocr_text": "1 12.1.",
+            "ground_truth": "12.1."
+        },
+        {
+            "cell_id": "R15C11",
+            "row_index": 15,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R16C0",
+            "row_index": 16,
+            "col_index": 0,
+            "ocr_text": "7103",
+            "ground_truth": "7103"
+        },
+        {
+            "cell_id": "R16C1",
+            "row_index": 16,
+            "col_index": 1,
+            "ocr_text": "20961",
+            "ground_truth": "20961"
+        },
+        {
+            "cell_id": "R16C2",
+            "row_index": 16,
+            "col_index": 2,
+            "ocr_text": "Piranesi: Intérieur de Ste Marie Majeure",
+            "ground_truth": "Piranesi: Intérieur de Ste Marie Majeure"
+        },
+        {
+            "cell_id": "R16C3",
+            "row_index": 16,
+            "col_index": 3,
+            "ocr_text": "1941-100/9",
+            "ground_truth": "1941-100/9"
+        },
+        {
+            "cell_id": "R16C4",
+            "row_index": 16,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R16C5",
+            "row_index": 16,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R16C6",
+            "row_index": 16,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R16C7",
+            "row_index": 16,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R16C8",
+            "row_index": 16,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R16C9",
+            "row_index": 16,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R16C10",
+            "row_index": 16,
+            "col_index": 10,
+            "ocr_text": "// 28.1.",
+            "ground_truth": "28.1."
+        },
+        {
+            "cell_id": "R16C11",
+            "row_index": 16,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R17C0",
+            "row_index": 17,
+            "col_index": 0,
+            "ocr_text": "7104",
+            "ground_truth": "7104"
+        },
+        {
+            "cell_id": "R17C1",
+            "row_index": 17,
+            "col_index": 1,
+            "ocr_text": "20962",
+            "ground_truth": "20962"
+        },
+        {
+            "cell_id": "R17C2",
+            "row_index": 17,
+            "col_index": 2,
+            "ocr_text": "Kutter:",
+            "ground_truth": "Kutter:"
+        },
+        {
+            "cell_id": "R17C3",
+            "row_index": 17,
+            "col_index": 3,
+            "ocr_text": "\" 17",
+            "ground_truth": "\" 17"
+        },
+        {
+            "cell_id": "R17C4",
+            "row_index": 17,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R17C5",
+            "row_index": 17,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R17C6",
+            "row_index": 17,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R17C7",
+            "row_index": 17,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R17C8",
+            "row_index": 17,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R17C9",
+            "row_index": 17,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R17C10",
+            "row_index": 17,
+            "col_index": 10,
+            "ocr_text": "\" 1",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R17C11",
+            "row_index": 17,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R18C0",
+            "row_index": 18,
+            "col_index": 0,
+            "ocr_text": "7105",
+            "ground_truth": "7105"
+        },
+        {
+            "cell_id": "R18C1",
+            "row_index": 18,
+            "col_index": 1,
+            "ocr_text": "20963",
+            "ground_truth": "20963"
+        },
+        {
+            "cell_id": "R18C2",
+            "row_index": 18,
+            "col_index": 2,
+            "ocr_text": "Piranesi. Intérieur de A. Pierre.",
+            "ground_truth": "Piranesi. Intérieur de St. Pierre."
+        },
+        {
+            "cell_id": "R18C3",
+            "row_index": 18,
+            "col_index": 3,
+            "ocr_text": "\" 21",
+            "ground_truth": "\" 21"
+        },
+        {
+            "cell_id": "R18C4",
+            "row_index": 18,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R18C5",
+            "row_index": 18,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R18C6",
+            "row_index": 18,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R18C7",
+            "row_index": 18,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R18C8",
+            "row_index": 18,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R18C9",
+            "row_index": 18,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R18C10",
+            "row_index": 18,
+            "col_index": 10,
+            "ocr_text": "\" 1",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R18C11",
+            "row_index": 18,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R19C0",
+            "row_index": 19,
+            "col_index": 0,
+            "ocr_text": "7106",
+            "ground_truth": "7106"
+        },
+        {
+            "cell_id": "R19C1",
+            "row_index": 19,
+            "col_index": 1,
+            "ocr_text": "20964",
+            "ground_truth": "20964"
+        },
+        {
+            "cell_id": "R19C2",
+            "row_index": 19,
+            "col_index": 2,
+            "ocr_text": "Inconnu: Personnification de l’Amérique",
+            "ground_truth": "Inconnu: Personnification de l’Amérique"
+        },
+        {
+            "cell_id": "R19C3",
+            "row_index": 19,
+            "col_index": 3,
+            "ocr_text": "\" 36",
+            "ground_truth": "\" 36"
+        },
+        {
+            "cell_id": "R19C4",
+            "row_index": 19,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R19C5",
+            "row_index": 19,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R19C6",
+            "row_index": 19,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R19C7",
+            "row_index": 19,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R19C8",
+            "row_index": 19,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R19C9",
+            "row_index": 19,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R19C10",
+            "row_index": 19,
+            "col_index": 10,
+            "ocr_text": "\" 3.2.",
+            "ground_truth": "3.2."
+        },
+        {
+            "cell_id": "R19C11",
+            "row_index": 19,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R20C0",
+            "row_index": 20,
+            "col_index": 0,
+            "ocr_text": "7107",
+            "ground_truth": "7107"
+        },
+        {
+            "cell_id": "R20C1",
+            "row_index": 20,
+            "col_index": 1,
+            "ocr_text": "20965",
+            "ground_truth": "20965"
+        },
+        {
+            "cell_id": "R20C2",
+            "row_index": 20,
+            "col_index": 2,
+            "ocr_text": "Ract rouge Vallée de la Pétrusse",
+            "ground_truth": "Race rouge\n:Vallée de la Pétrusse"
+        },
+        {
+            "cell_id": "R20C3",
+            "row_index": 20,
+            "col_index": 3,
+            "ocr_text": "\" 41",
+            "ground_truth": "\" 41"
+        },
+        {
+            "cell_id": "R20C4",
+            "row_index": 20,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R20C5",
+            "row_index": 20,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R20C6",
+            "row_index": 20,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R20C7",
+            "row_index": 20,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R20C8",
+            "row_index": 20,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R20C9",
+            "row_index": 20,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R20C10",
+            "row_index": 20,
+            "col_index": 10,
+            "ocr_text": "28.1",
+            "ground_truth": "28.1"
+        },
+        {
+            "cell_id": "R20C11",
+            "row_index": 20,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R21C0",
+            "row_index": 21,
+            "col_index": 0,
+            "ocr_text": "7108",
+            "ground_truth": "7108"
+        },
+        {
+            "cell_id": "R21C1",
+            "row_index": 21,
+            "col_index": 1,
+            "ocr_text": "20966",
+            "ground_truth": "20966"
+        },
+        {
+            "cell_id": "R21C2",
+            "row_index": 21,
+            "col_index": 2,
+            "ocr_text": "Marinelli: Les Trois Glands",
+            "ground_truth": "Marinelli: Les Trois Glands"
+        },
+        {
+            "cell_id": "R21C3",
+            "row_index": 21,
+            "col_index": 3,
+            "ocr_text": ".78",
+            "ground_truth": "\" 78"
+        },
+        {
+            "cell_id": "R21C4",
+            "row_index": 21,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R21C5",
+            "row_index": 21,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R21C6",
+            "row_index": 21,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R21C7",
+            "row_index": 21,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R21C8",
+            "row_index": 21,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R21C9",
+            "row_index": 21,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R21C10",
+            "row_index": 21,
+            "col_index": 10,
+            "ocr_text": "„ 12.1",
+            "ground_truth": "12.1."
+        },
+        {
+            "cell_id": "R21C11",
+            "row_index": 21,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R22C0",
+            "row_index": 22,
+            "col_index": 0,
+            "ocr_text": "7109",
+            "ground_truth": "7109"
+        },
+        {
+            "cell_id": "R22C1",
+            "row_index": 22,
+            "col_index": 1,
+            "ocr_text": "20967",
+            "ground_truth": "20967"
+        },
+        {
+            "cell_id": "R22C2",
+            "row_index": 22,
+            "col_index": 2,
+            "ocr_text": "Amelie princesse des Pays-Bas",
+            "ground_truth": ":Amelie princesse des Pays-Bas"
+        },
+        {
+            "cell_id": "R22C3",
+            "row_index": 22,
+            "col_index": 3,
+            "ocr_text": "\" 83",
+            "ground_truth": "\" 83"
+        },
+        {
+            "cell_id": "R22C4",
+            "row_index": 22,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R22C5",
+            "row_index": 22,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R22C6",
+            "row_index": 22,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R22C7",
+            "row_index": 22,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R22C8",
+            "row_index": 22,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R22C9",
+            "row_index": 22,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R22C10",
+            "row_index": 22,
+            "col_index": 10,
+            "ocr_text": "12.1.",
+            "ground_truth": "12.1."
+        },
+        {
+            "cell_id": "R22C11",
+            "row_index": 22,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R23C0",
+            "row_index": 23,
+            "col_index": 0,
+            "ocr_text": "7110",
+            "ground_truth": "7110"
+        },
+        {
+            "cell_id": "R23C1",
+            "row_index": 23,
+            "col_index": 1,
+            "ocr_text": "20968",
+            "ground_truth": "20968"
+        },
+        {
+            "cell_id": "R23C2",
+            "row_index": 23,
+            "col_index": 2,
+            "ocr_text": "ée 524c. Weima L'ange. gardien",
+            "ground_truth": "(née saye. Weimar)\nL'ange. gardien"
+        },
+        {
+            "cell_id": "R23C3",
+            "row_index": 23,
+            "col_index": 3,
+            "ocr_text": "88",
+            "ground_truth": "\" 88"
+        },
+        {
+            "cell_id": "R23C4",
+            "row_index": 23,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R23C5",
+            "row_index": 23,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R23C6",
+            "row_index": 23,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R23C7",
+            "row_index": 23,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R23C8",
+            "row_index": 23,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R23C9",
+            "row_index": 23,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R23C10",
+            "row_index": 23,
+            "col_index": 10,
+            "ocr_text": "4 3.2",
+            "ground_truth": "3.2."
+        },
+        {
+            "cell_id": "R23C11",
+            "row_index": 23,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R24C0",
+            "row_index": 24,
+            "col_index": 0,
+            "ocr_text": "7111",
+            "ground_truth": "7111"
+        },
+        {
+            "cell_id": "R24C1",
+            "row_index": 24,
+            "col_index": 1,
+            "ocr_text": "20969",
+            "ground_truth": "20969"
+        },
+        {
+            "cell_id": "R24C2",
+            "row_index": 24,
+            "col_index": 2,
+            "ocr_text": "... id (détail)",
+            "ground_truth": "id (détail)"
+        },
+        {
+            "cell_id": "R24C3",
+            "row_index": 24,
+            "col_index": 3,
+            "ocr_text": "\" \"",
+            "ground_truth": "\" \""
+        },
+        {
+            "cell_id": "R24C4",
+            "row_index": 24,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R24C5",
+            "row_index": 24,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R24C6",
+            "row_index": 24,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R24C7",
+            "row_index": 24,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R24C8",
+            "row_index": 24,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R24C9",
+            "row_index": 24,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R24C10",
+            "row_index": 24,
+            "col_index": 10,
+            "ocr_text": "\" \"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R24C11",
+            "row_index": 24,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R25C0",
+            "row_index": 25,
+            "col_index": 0,
+            "ocr_text": "7112",
+            "ground_truth": "7112"
+        },
+        {
+            "cell_id": "R25C1",
+            "row_index": 25,
+            "col_index": 1,
+            "ocr_text": "20970",
+            "ground_truth": "20970"
+        },
+        {
+            "cell_id": "R25C2",
+            "row_index": 25,
+            "col_index": 2,
+            "ocr_text": "Bouchor: Cavaliers marocains",
+            "ground_truth": "Bouchor: Cavaliers marocains"
+        },
+        {
+            "cell_id": "R25C3",
+            "row_index": 25,
+            "col_index": 3,
+            "ocr_text": "95",
+            "ground_truth": "\" 95"
+        },
+        {
+            "cell_id": "R25C4",
+            "row_index": 25,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R25C5",
+            "row_index": 25,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R25C6",
+            "row_index": 25,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R25C7",
+            "row_index": 25,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R25C8",
+            "row_index": 25,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R25C9",
+            "row_index": 25,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R25C10",
+            "row_index": 25,
+            "col_index": 10,
+            "ocr_text": "1 28.1.",
+            "ground_truth": "28.1."
+        },
+        {
+            "cell_id": "R25C11",
+            "row_index": 25,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R26C0",
+            "row_index": 26,
+            "col_index": 0,
+            "ocr_text": "7113",
+            "ground_truth": "7113"
+        },
+        {
+            "cell_id": "R26C1",
+            "row_index": 26,
+            "col_index": 1,
+            "ocr_text": "2097",
+            "ground_truth": "2097"
+        },
+        {
+            "cell_id": "R26C2",
+            "row_index": 26,
+            "col_index": 2,
+            "ocr_text": "Marinelli: Le Pont Adolphe",
+            "ground_truth": "Marinelli: Le Pont Adolphe"
+        },
+        {
+            "cell_id": "R26C3",
+            "row_index": 26,
+            "col_index": 3,
+            "ocr_text": "\" 101",
+            "ground_truth": "\" 101"
+        },
+        {
+            "cell_id": "R26C4",
+            "row_index": 26,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R26C5",
+            "row_index": 26,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R26C6",
+            "row_index": 26,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R26C7",
+            "row_index": 26,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R26C8",
+            "row_index": 26,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R26C9",
+            "row_index": 26,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R26C10",
+            "row_index": 26,
+            "col_index": 10,
+            "ocr_text": "\" 12.1",
+            "ground_truth": "12.1."
+        },
+        {
+            "cell_id": "R26C11",
+            "row_index": 26,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R27C0",
+            "row_index": 27,
+            "col_index": 0,
+            "ocr_text": "7114",
+            "ground_truth": "7114"
+        },
+        {
+            "cell_id": "R27C1",
+            "row_index": 27,
+            "col_index": 1,
+            "ocr_text": "20972",
+            "ground_truth": "20972"
+        },
+        {
+            "cell_id": "R27C2",
+            "row_index": 27,
+            "col_index": 2,
+            "ocr_text": "E. Schengen: Le pont dit \"Stîrchen\"",
+            "ground_truth": "E. Schengen: Le pont dit \"Stîrchen\""
+        },
+        {
+            "cell_id": "R27C3",
+            "row_index": 27,
+            "col_index": 3,
+            "ocr_text": "102",
+            "ground_truth": "\" 102"
+        },
+        {
+            "cell_id": "R27C4",
+            "row_index": 27,
+            "col_index": 4,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R27C5",
+            "row_index": 27,
+            "col_index": 5,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R27C6",
+            "row_index": 27,
+            "col_index": 6,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R27C7",
+            "row_index": 27,
+            "col_index": 7,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R27C8",
+            "row_index": 27,
+            "col_index": 8,
+            "ocr_text": "\"",
+            "ground_truth": "\""
+        },
+        {
+            "cell_id": "R27C9",
+            "row_index": 27,
+            "col_index": 9,
+            "ocr_text": "",
+            "ground_truth": ""
+        },
+        {
+            "cell_id": "R27C10",
+            "row_index": 27,
+            "col_index": 10,
+            "ocr_text": "1 28.1",
+            "ground_truth": "28.1."
+        },
+        {
+            "cell_id": "R27C11",
+            "row_index": 27,
+            "col_index": 11,
+            "ocr_text": "",
+            "ground_truth": "\""
+        }
+    ]
+}
