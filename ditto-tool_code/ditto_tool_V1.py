@@ -4,7 +4,7 @@ Skript für das Ditto-Tool (Version 1)
 ================================================================================
 
 Dieses Skript dient zur Ersetzung von Ditto-Zeichen zu Beginn einer Tabellezeile durch das erste Wort in der Kontextzeile, also der Zeile über der Ditto-Zeile.
-Die Auswahlmöglichkeiten des Programms werden über die Tastatur gesteuert ("[r]eplace / [c]hange / [s]kip / [q]uit? _ ") und kann unterbrochen werden, wobei der Fortschritt in einer JSON Datei gespeichert wird. Die JSON-Datei 
+Die Auswahlmöglichkeiten des Programms werden über die Tastatur gesteuert ("[r]eplace / [c]hange / [s]kip / [q]uit? _ ") und kann unterbrochen werden, wobei der Fortschritt in einer JSON Datei gespeichert wird.
 
 Voraussetzungen:
 - Installation von pandas (https://pypi.org/project/pandas/, pip install pandas)
