@@ -1,17 +1,28 @@
 """
 ===============================================================================
-Skript für das Ditto-Tool (Version 4) 
+DITTO-TOOL – SEMIAUTOMATISCHE DITTO-BEREINIGUNG (Version 4) 
 ================================================================================
+KONTEXT:    Code zugehörig zur Masterarbeit "Das inventarisierte Gedächtnis: Ein Digital-Humanities-Workflow zur automatisierten Erschließung musealer Metadaten am Beispiel des „Catalogue des Photographies“ (1940–1966)" (Digital Humanities, Universität Trier)
+AUTORIN:    Rebecca Daniel 
 
+
+BESCHREIBUNG:
 Dieses Skript dient zur Ersetzung von Ditto-Zeichen zu Beginn einer Tabellezeile durch das erste Wort in der Kontextzeile, also der Zeile über der Ditto-Zeile.
 
 
-Voraussetzungen:
+SYSTEMVORAUSSETZUNGEN & DATEIEN
+- Python 3.x 
 - Installation von pandas (https://pypi.org/project/pandas/, pip install pandas)
-- Die Inventarstabelle (ORIGINAL_FILE) sollte im gleichen Ordner wie das Skript liegen
+- weitere Bibliotheken standardmäßig in Python enthalten
+- Eingabedatei (ORIGINAL_FILE; im selben Verzeichnis)
+- Automatisch generierte Dateien: "progress.json (Fortschritt), Arbeitsdatei (WORK_FILE)
 
 
-Mit dem ersten Durchlauf des Codes wird die Fortschrittsdatei ("progress.json") und eine Arbeitsdatei der Tabelle (WORK_FILE) angelegt. 
+UPDATES IN VERSION 4: 
+1. Wechsel von CLI zu GUI mit Einrichtung des GUI-Setups
+2. Hinzufügen von "Copy Current" und "Copy Previous" Button
+3. Sicherung bei Verwechslung von "Change" und "Replace"-Aktionen: Wenn Inhalt des Textfeldes geändert ist und "Replace" geklickt wird, wird das als "Change" interpretiert
+
 
 
 """

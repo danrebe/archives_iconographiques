@@ -1,17 +1,24 @@
 """
 ===============================================================================
-Skript für das Ditto-Tool (Version 1) 
+DITTO-TOOL – SEMIAUTOMATISCHE DITTO-BEREINIGUNG (Version 1)
 ================================================================================
+KONTEXT:    Code zugehörig zur Masterarbeit "Das inventarisierte Gedächtnis: Ein Digital-Humanities-Workflow zur automatisierten Erschließung musealer Metadaten am Beispiel des „Catalogue des Photographies“ (1940–1966)" (Digital Humanities, Universität Trier)
+AUTORIN:    Rebecca Daniel 
 
-Dieses Skript dient zur Ersetzung von Ditto-Zeichen zu Beginn einer Tabellezeile durch das erste Wort in der Kontextzeile, also der Zeile über der Ditto-Zeile.
-Die Auswahlmöglichkeiten des Programms werden über die Tastatur gesteuert ("[r]eplace / [c]hange / [s]kip / [q]uit? _ ") und kann unterbrochen werden, wobei der Fortschritt in einer JSON Datei gespeichert wird.
 
-Voraussetzungen:
+BESCHREIBUNG:
+Dieses Skript dient der semiautomatischen Bereinigung von Wiederholungszeichen (Ditto-Zeichen) in Tabellendaten (Spalte 'sujet').
+Es verarbeitet das führende Ditto zu Beginn einer Tabellezeile durch das erste Wort in der Kontextzeile, also der Zeile über der Ditto-Zeile.
+Die Auswahlmöglichkeiten des Programms werden über die Tastatur gesteuert ("[r]eplace / [c]hange / [s]kip / [q]uit? _ "). Der Bearbeitungsfortschritt wird in einer Fortschrittsdatei gespeichert.
+
+
+SYSTEMVORAUSSETZUNGEN & DATEIEN
+- Python 3.x 
 - Installation von pandas (https://pypi.org/project/pandas/, pip install pandas)
-- Die Inventarstabelle (ORIGINAL_FILE) sollte im gleichen Ordner wie das Skript liegen
+- weitere Bibliotheken standardmäßig in Python enthalten
+- Eingabedatei (ORIGINAL_FILE; im selben Verzeichnis)
+- Automatisch generierte Dateien: "progress.json (Fortschritt), Arbeitsdatei (WORK_FILE)
 
-
-Mit dem ersten Durchlauf des Codes wird die Fortschrittsdatei ("progress.json") und eine Arbeitsdatei der Tabelle (WORK_FILE) angelegt. 
 
 """
 

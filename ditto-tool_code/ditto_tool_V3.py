@@ -1,21 +1,29 @@
 """
 ===============================================================================
-Skript für das Ditto-Tool (Version 3) 
+DITTO-TOOL – SEMIAUTOMATISCHE DITTO-BEREINIGUNG (Version 3) 
 ================================================================================
+KONTEXT:    Code zugehörig zur Masterarbeit "Das inventarisierte Gedächtnis: Ein Digital-Humanities-Workflow zur automatisierten Erschließung musealer Metadaten am Beispiel des „Catalogue des Photographies“ (1940–1966)" (Digital Humanities, Universität Trier)
+AUTORIN:    Rebecca Daniel 
 
-Dieses Skript dient zur Ersetzung von Ditto-Zeichen zu Beginn einer Tabellezeile. Das Tool zählt die Ditto-Zeichen am Anfang der Zelle und ersetzt sie durch die gleiche Anzahl an Worten aus der Kontextzelle.
-Die Auswahlmöglichkeiten des Programms werden über die Tastatur gesteuert ("[r]eplace / [c]hange / [s]kip / [q]uit? _ ") und kann unterbrochen werden, wobei der Fortschritt in einer JSON Datei gespeichert wird.
 
-Voraussetzungen:
+BESCHREIBUNG:
+Dieses Skript dient der semiautomatischen Bereinigung von Wiederholungszeichen (Ditto-Zeichen) in Tabellendaten (Spalte 'sujet').
+Es verarbeitet die führenden Dittos (Leading Dittos) zu Beginn einer Tabellezeile durch das erste Wort in der Kontextzeile, also der Zeile über der Ditto-Zeile.
+Die Auswahlmöglichkeiten des Programms werden über die Tastatur gesteuert ("[r]eplace / [c]hange / [s]kip / [q]uit? _ "). Der Bearbeitungsfortschritt wird in einer Fortschrittsdatei gespeichert.
+
+
+SYSTEMVORAUSSETZUNGEN & DATEIEN
+- Python 3.x 
 - Installation von pandas (https://pypi.org/project/pandas/, pip install pandas)
-- Die Inventarstabelle (ORIGINAL_FILE) sollte im gleichen Ordner wie das Skript liegen
-
-Updates dieser Version: 
-- Ergänzung von Stoppwortliste mit Wörtern, die keine eigenen Dittos erhalten haben
-- Ersetzung von bisherigem Ersetzungsalogrithmus first_n_words zu first_n_content_words_with_carry mit dem die Stoppwörter als "carry-along" Wörter mit in den Ersetzungsvorschlag genommen werden, ohne zu den n-Wörtern gezählt werden
+- weitere Bibliotheken standardmäßig in Python enthalten
+- Eingabedatei (ORIGINAL_FILE; im selben Verzeichnis)
+- Automatisch generierte Dateien: "progress.json (Fortschritt), Arbeitsdatei (WORK_FILE)
 
 
-Mit dem ersten Durchlauf des Codes wird die Fortschrittsdatei ("progress.json") und eine Arbeitsdatei der Tabelle (WORK_FILE) angelegt. 
+UPDATES IN VERSION 3:
+1. Einführung von Stoppwortliste mit Wörtern, die keine eigenen Dittos erhalten haben
+2. Ersetzung von bisherigem Ersetzungsalogrithmus first_n_words zu first_n_content_words_with_carry mit dem die Stoppwörter als "carry-along" Wörter mit in den Ersetzungsvorschlag genommen werden, ohne zu den n-Wörtern gezählt werden
+
 
 """
 import pandas as pd
