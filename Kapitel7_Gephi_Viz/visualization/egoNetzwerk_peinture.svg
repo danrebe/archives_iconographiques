@@ -1,0 +1,662 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+    "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" >
+<svg contentScriptType="text/ecmascript" width="366.10196"
+     xmlns:xlink="http://www.w3.org/1999/xlink" zoomAndPan="magnify"
+     contentStyleType="text/css"
+     viewBox="-331.098572 281.000000 366.101959 370.000000" height="370.0"
+     preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"
+     version="1.1">
+    <g id="edges">
+        <path fill="none" stroke-width="0.85678226"
+              d="M -256.894226,402.509399 L -162.879532,476.981476"
+              class="id_j.g._strock id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -194.828064,614.491394 L -157.600327,494.012054"
+              class="id_j._neumann id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="4.0075297"
+              d="M -65.033539,481.104462 L -143.611542,483.377441"
+              class="id_jos._kutter id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="1.3819069"
+              d="M -86.234917,433.101257 L -145.734695,477.251892"
+              class="id_christ id_peinture" stroke-opacity="0.8"
+              stroke="#ff7045"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -287.992859,576.662415 L -163.278244,489.861511"
+              class="id_l._kuschmann id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="2.432156"
+              d="M -116.172867,418.010803 L -148.975021,474.353119"
+              class="id_dom._lang id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="2.9572806"
+              d="M -144.703964,488.433136 L -63.242363,528.239990"
+              class="id_peinture id_portrait" stroke-opacity="0.8"
+              stroke="#23966f"/>
+        <path fill="none" stroke-width="1.3819069"
+              d="M -253.028809,334.529175 L -206.625336,369.707001"
+              class="id_dessus id_echternach" stroke-opacity="0.8"
+              stroke="#d97dd8"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -254.697479,336.113617 L -160.483170,474.754059"
+              class="id_dessus id_peinture" stroke-opacity="0.8"
+              stroke="#d97dd8"/>
+        <path fill="none" stroke-width="4.5326543"
+              d="M -192.529510,388.210938 L -158.416611,473.656128"
+              class="id_echternach id_peinture" stroke-opacity="0.8"
+              stroke="#d97dd8"/>
+        <path fill="none" stroke-width="3.4824052"
+              d="M -185.273590,379.843903 L -159.593994,386.069489"
+              class="id_echternach id_refuge_d" stroke-opacity="0.8"
+              stroke="#d97dd8"/>
+        <path fill="none" stroke-width="1.9070314"
+              d="M -154.205261,472.888000 L -152.722870,394.978546"
+              class="id_peinture id_refuge_d" stroke-opacity="0.8"
+              stroke="#23966f"/>
+        <path fill="none" stroke-width="6.108028"
+              d="M -175.645264,443.003052 L -159.409470,474.112000"
+              class="id_j._schaack id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -279.409546,445.641327 L -164.746368,480.543762"
+              class="id_marinelli id_peinture" stroke-opacity="0.8"
+              stroke="#d97dd8"/>
+        <path fill="none" stroke-width="4.5326543"
+              d="M -167.498886,562.440735 L -156.182053,494.347412"
+              class="id_paysage id_peinture" stroke-opacity="0.8"
+              stroke="#ff7045"/>
+        <path fill="none" stroke-width="2.432156"
+              d="M -214.699295,508.299011 L -164.413345,487.772766"
+              class="id_harry_rabinger id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -57.285904,488.411804 L -56.241871,523.724060"
+              class="id_jos._kutter id_portrait" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="1.9070314"
+              d="M -78.473122,545.553955 L -62.872131,535.988403"
+              class="id_p._blanc id_portrait" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="3.4824052"
+              d="M -89.712196,544.405701 L -146.532745,491.082916"
+              class="id_p._blanc id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="1.9070314"
+              d="M -236.608856,472.688385 L -165.119080,482.256622"
+              class="id_a._thyes id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="2.9572806"
+              d="M -127.303741,553.649231 L -150.507446,493.763824"
+              class="id_ardennes id_peinture" stroke-opacity="0.8"
+              stroke="#d97dd8"/>
+        <path fill="none" stroke-width="3.4824052"
+              d="M -136.907791,586.035461 L -152.589584,494.338989"
+              class="id_g._oppenheim id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="3.4824052"
+              d="M -206.144119,481.351410 L -165.203552,483.201965"
+              class="id_j.p._beckius id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -161.127899,492.151611 L -230.384048,579.396179"
+              class="id_peinture id_reckinger" stroke-opacity="0.8"
+              stroke="#23966f"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -288.257843,525.790283 L -164.716782,486.931488"
+              class="id_j.p._lamboray id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="1.9070314"
+              d="M -204.167511,553.247803 L -160.696426,492.476868"
+              class="id_josy_meyers id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -51.075600,476.975952 L -11.319931,452.806366"
+              class="id_jos._kutter id_paysage_de_neige" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -12.170424,450.719574 L -143.886063,481.250275"
+              class="id_paysage_de_neige id_peinture" stroke-opacity="0.8"
+              stroke="#ff7045"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -152.951065,636.599792 L -154.307663,494.493103"
+              class="id_e._kurth id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="3.4824052"
+              d="M -132.106537,355.558411 L -152.558014,473.046112"
+              class="id_luxembourg id_peinture" stroke-opacity="0.8"
+              stroke="#d97dd8"/>
+        <path fill="none" stroke-width="4.0075297"
+              d="M -181.002716,524.762817 L -160.282349,492.758820"
+              class="id_ferd._d&apos;huart id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -141.577713,588.976624 L -162.657791,574.052002"
+              class="id_g._oppenheim id_paysage" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="4.0075297"
+              d="M -45.908463,599.590881 L -60.411652,612.667786"
+              class="id_klopp id_nico_klopp" stroke-opacity="0.8"
+              stroke="#d97dd8"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -45.714687,589.726196 L -146.677353,491.234039"
+              class="id_klopp id_peinture" stroke-opacity="0.8" stroke="#d97dd8"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -69.617035,611.504944 L -148.438263,492.692627"
+              class="id_nico_klopp id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="1.3819069"
+              d="M -251.373856,505.644073 L -164.947845,486.075592"
+              class="id_f._seimetz id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="17.135645"
+              d="M -143.619400,483.172729 L -108.804863,481.504517"
+              class="id_peinture id_verre" stroke-opacity="0.8" stroke="#23966f"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -41.171494,412.805267 L -145.253220,477.957428"
+              class="id_clervaux id_peinture" stroke-opacity="0.8"
+              stroke="#d97dd8"/>
+        <path fill="none" stroke-width="1.3819069"
+              d="M -126.983406,567.015930 L -133.411850,586.302246"
+              class="id_ardennes id_g._oppenheim" stroke-opacity="0.8"
+              stroke="#d97dd8"/>
+        <path fill="none" stroke-width="1.3819069"
+              d="M -218.794601,429.780792 L -162.694275,476.753998"
+              class="id_j._noerdinger id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -298.080170,481.107605 L -165.212830,483.495667"
+              class="id_j._dasbourg id_peinture" stroke-opacity="0.8"
+              stroke="#8cb900"/>
+        <path fill="none" stroke-width="2.432156"
+              d="M -187.527206,369.523804 L -153.584900,342.752106"
+              class="id_echternach id_luxembourg" stroke-opacity="0.8"
+              stroke="#d97dd8"/>
+        <path fill="none" stroke-width="1.3819069"
+              d="M -139.020798,353.606354 L -149.924377,381.066223"
+              class="id_luxembourg id_refuge_d" stroke-opacity="0.8"
+              stroke="#d97dd8"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -143.616776,484.148590 L -14.287597,489.645447"
+              class="id_peinture id_vierge_de_douleur" stroke-opacity="0.8"
+              stroke="#23966f"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -93.368362,481.857422 L -14.262905,489.283081"
+              class="id_verre id_vierge_de_douleur" stroke-opacity="0.8"
+              stroke="#23966f"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -70.111122,388.522064 L -147.247116,475.602600"
+              class="id_panneau id_peinture" stroke-opacity="0.8"
+              stroke="#23966f"/>
+        <path fill="none" stroke-width="1.3819069"
+              d="M -231.527710,543.997314 L -162.921219,490.345215"
+              class="id_papier id_peinture" stroke-opacity="0.8"
+              stroke="#23966f"/>
+        <path fill="none" stroke-width="0.85678226"
+              d="M -185.400513,295.752625 L -156.168533,473.029999"
+              class="id_consolatrix id_peinture" stroke-opacity="0.8"
+              stroke="#ff7045"/>
+        <path fill="none" stroke-width="1.3819069"
+              d="M -180.004410,291.907684 L -156.885834,304.418793"
+              class="id_consolatrix id_luxembourg" stroke-opacity="0.8"
+              stroke="#ff7045"/>
+    </g>
+    <g id="nodes">
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.25" cx="-243.547"
+                class="id_a._thyes" cy="471.7598" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#d97dd8" r="6.3556604" cx="-124.736496"
+                class="id_ardennes" cy="560.2749" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#ff7045" r="6.7783017" cx="-80.189224"
+                class="id_christ" cy="428.61517" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#d97dd8" r="6.9896226" cx="-34.61117"
+                class="id_clervaux" cy="408.6987" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#ff7045" r="6.7783017" cx="-186.62535"
+                class="id_consolatrix" cy="288.32462" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#d97dd8" r="6.3556604" cx="-258.69128"
+                class="id_dessus" cy="330.23654" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.25" cx="-112.65092"
+                class="id_dom._lang" cy="411.96136" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.25" cx="-152.88425"
+                class="id_e._kurth" cy="643.5995" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#d97dd8" r="11.321698" cx="-197.00545"
+                class="id_echternach" cy="376.9997" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.25" cx="-258.20105"
+                class="id_f._seimetz" cy="507.18988" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.3556604" cx="-184.86444"
+                class="id_ferd._d&apos;huart" cy="530.7275" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.461321" cx="-135.69217"
+                class="id_g._oppenheim" cy="593.14355" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.25" cx="-221.18016"
+                class="id_harry_rabinger" cy="510.94446" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.25" cx="-305.07904"
+                class="id_j._dasbourg" cy="480.9818" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.25" cx="-196.89464"
+                class="id_j._neumann" cy="621.1794" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.25" cx="-224.16165"
+                class="id_j._noerdinger" cy="425.28693" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.25" cx="-178.88402"
+                class="id_j._schaack" cy="436.79736" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.25" cx="-262.38132"
+                class="id_j.g._strock" cy="398.1629" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.25" cx="-213.13698"
+                class="id_j.p._beckius" cy="481.03534" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.25" cx="-294.9353"
+                class="id_j.p._lamboray" cy="527.8906" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.7783017" cx="-57.508385"
+                class="id_jos._kutter" cy="480.88678" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.461321" cx="-208.36305"
+                class="id_josy_meyers" cy="559.11304" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#d97dd8" r="6.461321" cx="-40.55275"
+                class="id_klopp" cy="594.76184" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.25" cx="-293.73828"
+                class="id_l._kuschmann" cy="580.6612" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#d97dd8" r="34.25" cx="-126.10423"
+                class="id_luxembourg" cy="321.07693" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#d97dd8" r="6.25" cx="-286.10617"
+                class="id_marinelli" cy="443.60294" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.3556604" cx="-65.68889"
+                class="id_nico_klopp" cy="617.4261" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#8cb900" r="6.3556604" cx="-84.530785"
+                class="id_p._blanc" cy="549.2681" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#23966f" r="6.5669813" cx="-65.25944"
+                class="id_panneau" cy="383.0449" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#23966f" r="6.25" cx="-237.04181"
+                class="id_papier" cy="548.3095" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#ff7045" r="6.6726418" cx="-168.7158"
+                class="id_paysage" cy="569.76294" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#ff7045" r="6.3556604" cx="-5.248285"
+                class="id_paysage_de_neige" cy="449.11508" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#23966f" r="10.053774" cx="-154.4108"
+                class="id_peinture" cy="483.68982" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#ff7045" r="7.3066034" cx="-56.003777"
+                class="id_portrait" cy="531.77716" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#d97dd8" r="6.25" cx="-234.7362"
+                class="id_reckinger" cy="584.8788" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#d97dd8" r="6.461321" cx="-152.58568"
+                class="id_refuge_d" cy="387.76852" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#23966f" r="6.9896226" cx="-101.07411"
+                class="id_verre" cy="481.1341" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+        <circle fill-opacity="1.0" fill="#ff7045" r="6.3556604" cx="-7.188346"
+                class="id_vierge_de_douleur" cy="489.94717" stroke="#ffffff"
+                stroke-opacity="1.0" stroke-width="1.5"/>
+    </g>
+    <g id="node-labels-outline">
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_a._thyes" x="-243.547" stroke-linejoin="round"
+              y="474.94946" font-size="10">
+            a. thyes
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_christ" x="-80.189224" stroke-linejoin="round"
+              y="431.80484" font-size="10">
+            christ
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.0309375" font-family="Arial"
+              class="id_clervaux" x="-34.61117" stroke-linejoin="round"
+              y="412.17224" font-size="11">
+            clervaux
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_dom._lang" x="-112.65092" stroke-linejoin="round"
+              y="415.15103" font-size="10">
+            dom. lang
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_e._kurth" x="-152.88425" stroke-linejoin="round"
+              y="646.7892" font-size="10">
+            e. kurth
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.045" font-family="Arial"
+              class="id_echternach" x="-197.00545" stroke-linejoin="round"
+              y="382.41904" font-size="16">
+            echternach
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_f._seimetz" x="-258.20105" stroke-linejoin="round"
+              y="510.37955" font-size="10">
+            f. seimetz
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_ferd._d&apos;huart" x="-184.86444"
+              stroke-linejoin="round" y="533.9172" font-size="10">
+            ferd. d&apos;huart
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_g._oppenheim" x="-135.69217" stroke-linejoin="round"
+              y="596.33325" font-size="10">
+            g. oppenheim
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_j._dasbourg" x="-305.07904" stroke-linejoin="round"
+              y="484.17148" font-size="10">
+            j. dasbourg
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_j._neumann" x="-196.89464" stroke-linejoin="round"
+              y="624.3691" font-size="10">
+            j. neumann
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_j._noerdinger" x="-224.16165" stroke-linejoin="round"
+              y="428.4766" font-size="10">
+            j. noerdinger
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_j.g._strock" x="-262.38132" stroke-linejoin="round"
+              y="401.35257" font-size="10">
+            j.g. strock
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_j.p._lamboray" x="-294.9353" stroke-linejoin="round"
+              y="531.0803" font-size="10">
+            j.p. lamboray
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_jos._kutter" x="-57.508385" stroke-linejoin="round"
+              y="484.07645" font-size="10">
+            jos. kutter
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_klopp" x="-40.55275" stroke-linejoin="round"
+              y="597.95154" font-size="10">
+            klopp
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_l._kuschmann" x="-293.73828" stroke-linejoin="round"
+              y="583.8509" font-size="10">
+            l. kuschmann
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.135" font-family="Arial"
+              class="id_luxembourg" x="-126.10423" stroke-linejoin="round"
+              y="336.79822" font-size="48">
+            luxembourg
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_marinelli" x="-286.10617" stroke-linejoin="round"
+              y="446.7926" font-size="10">
+            marinelli
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_nico_klopp" x="-65.68889" stroke-linejoin="round"
+              y="620.6158" font-size="10">
+            nico klopp
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_p._blanc" x="-84.530785" stroke-linejoin="round"
+              y="552.4578" font-size="10">
+            p. blanc
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_panneau" x="-65.25944" stroke-linejoin="round"
+              y="386.23456" font-size="10">
+            panneau
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_papier" x="-237.04181" stroke-linejoin="round"
+              y="551.4992" font-size="10">
+            papier
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_paysage" x="-168.7158" stroke-linejoin="round"
+              y="572.95264" font-size="10">
+            paysage
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.028125001" font-family="Arial"
+              class="id_paysage_de_neige" x="-5.248285" stroke-linejoin="round"
+              y="452.30475" font-size="10">
+            paysage de neige
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.0421875" font-family="Arial"
+              class="id_peinture" x="-154.4108" stroke-linejoin="round"
+              y="488.54144" font-size="15">
+            peinture
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.0309375" font-family="Arial"
+              class="id_portrait" x="-56.003777" stroke-linejoin="round"
+              y="535.25073" font-size="11">
+            portrait
+        </text>
+        <text stroke="#000000" stroke-linecap="round"
+              style="text-anchor: middle;" stroke-opacity="1.0" fill="none"
+              font-weight="bold" stroke-width="0.0309375" font-family="Arial"
+              class="id_verre" x="-101.07411" stroke-linejoin="round"
+              y="484.60764" font-size="11">
+            verre
+        </text>
+    </g>
+    <g id="node-labels">
+        <text font-size="10" x="-243.547" y="474.94946" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_a._thyes" font-weight="bold">
+            a. thyes
+        </text>
+        <text font-size="10" x="-80.189224" y="431.80484" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_christ" font-weight="bold">
+            christ
+        </text>
+        <text font-size="11" x="-34.61117" y="412.17224" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_clervaux" font-weight="bold">
+            clervaux
+        </text>
+        <text font-size="10" x="-112.65092" y="415.15103" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_dom._lang" font-weight="bold">
+            dom. lang
+        </text>
+        <text font-size="10" x="-152.88425" y="646.7892" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_e._kurth" font-weight="bold">
+            e. kurth
+        </text>
+        <text font-size="16" x="-197.00545" y="382.41904" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_echternach" font-weight="bold">
+            echternach
+        </text>
+        <text font-size="10" x="-258.20105" y="510.37955" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_f._seimetz" font-weight="bold">
+            f. seimetz
+        </text>
+        <text font-size="10" x="-184.86444" y="533.9172" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_ferd._d&apos;huart" font-weight="bold">
+            ferd. d&apos;huart
+        </text>
+        <text font-size="10" x="-135.69217" y="596.33325" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_g._oppenheim" font-weight="bold">
+            g. oppenheim
+        </text>
+        <text font-size="10" x="-305.07904" y="484.17148" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_j._dasbourg" font-weight="bold">
+            j. dasbourg
+        </text>
+        <text font-size="10" x="-196.89464" y="624.3691" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_j._neumann" font-weight="bold">
+            j. neumann
+        </text>
+        <text font-size="10" x="-224.16165" y="428.4766" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_j._noerdinger" font-weight="bold">
+            j. noerdinger
+        </text>
+        <text font-size="10" x="-262.38132" y="401.35257" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_j.g._strock" font-weight="bold">
+            j.g. strock
+        </text>
+        <text font-size="10" x="-294.9353" y="531.0803" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_j.p._lamboray" font-weight="bold">
+            j.p. lamboray
+        </text>
+        <text font-size="10" x="-57.508385" y="484.07645" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_jos._kutter" font-weight="bold">
+            jos. kutter
+        </text>
+        <text font-size="10" x="-40.55275" y="597.95154" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_klopp" font-weight="bold">
+            klopp
+        </text>
+        <text font-size="10" x="-293.73828" y="583.8509" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_l._kuschmann" font-weight="bold">
+            l. kuschmann
+        </text>
+        <text font-size="48" x="-126.10423" y="336.79822" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_luxembourg" font-weight="bold">
+            luxembourg
+        </text>
+        <text font-size="10" x="-286.10617" y="446.7926" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_marinelli" font-weight="bold">
+            marinelli
+        </text>
+        <text font-size="10" x="-65.68889" y="620.6158" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_nico_klopp" font-weight="bold">
+            nico klopp
+        </text>
+        <text font-size="10" x="-84.530785" y="552.4578" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_p._blanc" font-weight="bold">
+            p. blanc
+        </text>
+        <text font-size="10" x="-65.25944" y="386.23456" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_panneau" font-weight="bold">
+            panneau
+        </text>
+        <text font-size="10" x="-237.04181" y="551.4992" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_papier" font-weight="bold">
+            papier
+        </text>
+        <text font-size="10" x="-168.7158" y="572.95264" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_paysage" font-weight="bold">
+            paysage
+        </text>
+        <text font-size="10" x="-5.248285" y="452.30475" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_paysage_de_neige" font-weight="bold">
+            paysage de neige
+        </text>
+        <text font-size="15" x="-154.4108" y="488.54144" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_peinture" font-weight="bold">
+            peinture
+        </text>
+        <text font-size="11" x="-56.003777" y="535.25073" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_portrait" font-weight="bold">
+            portrait
+        </text>
+        <text font-size="11" x="-101.07411" y="484.60764" fill-opacity="1.0"
+              fill="#000000" font-family="Arial" style="text-anchor: middle;"
+              class="id_verre" font-weight="bold">
+            verre
+        </text>
+    </g>
+</svg>

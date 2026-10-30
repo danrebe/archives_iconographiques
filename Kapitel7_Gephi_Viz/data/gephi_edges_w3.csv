@@ -1,0 +1,1631 @@
+Source,Target,Weight,Type
+pierre,wasserbillig,4,undirected
+inscription,mersch,11,undirected
+sarcophage,wasserbillig,5,undirected
+bronze,minerve,11,undirected
+dalheim,inscription,7,undirected
+pierre,titelberg,9,undirected
+bronze,hellange,10,undirected
+junglinster,verre,10,undirected
+altrier,bisenius,5,undirected
+larochette,maison,5,undirected
+echternach,schouppe,4,undirected
+mersch,pierre,16,undirected
+strassen,terra,4,undirected
+luxembourg,scheeschlach,3,undirected
+eglise,luxembourg,78,undirected
+alzette,grund,36,undirected
+alzette,luxembourg,30,undirected
+grund,luxembourg,175,undirected
+bois,eglise,10,undirected
+bois,luxembourg,20,undirected
+luxembourg,pfaffenthal,80,undirected
+luxembourg,pierre,30,undirected
+milan,pierre,3,undirected
+pfaffenthal,pierre,4,undirected
+autel,luxembourg,4,undirected
+eglise,grund,48,undirected
+grund,udalric,4,undirected
+jean nepomucene,luxembourg,3,undirected
+jean nepomucene,rue de l'eau,5,undirected
+luxembourg,rue de l'eau,20,undirected
+luxembourg,rue du casino,4,undirected
+citadelle du st. esprit,grund,8,undirected
+citadelle du st. esprit,luxembourg,3,undirected
+grund,st. quirin,18,undirected
+luxembourg,st. quirin,11,undirected
+hellange,masque de,3,undirected
+contern,eglise,5,undirected
+eglise,junglinster,24,undirected
+eglise,metzenhausen,4,undirected
+junglinster,metzenhausen,4,undirected
+eglise,oberwampach,15,undirected
+luxembourg,plan,8,undirected
+luxembourg,relief,17,undirected
+luxembourg,weydert,6,undirected
+plan,relief,6,undirected
+plan,weydert,4,undirected
+relief,weydert,8,undirected
+eglise,haller,7,undirected
+bois,bucholtz,5,undirected
+bois,dalheim,5,undirected
+bucholtz,dalheim,5,undirected
+junglinster,tomb,3,undirected
+ansembourg,chapelle,5,undirected
+eglise,pierre,49,undirected
+eglise,sanem,3,undirected
+cimetiere,roeser,3,undirected
+relief,vierge a l'enfant,7,undirected
+j.b. fresez,vianden,3,undirected
+ruines du chateau,vianden,14,undirected
+grund,pont,8,undirected
+luxembourg,pont,10,undirected
+pierre,tete,4,undirected
+antependium de,rosport,3,undirected
+pierre,rosport,6,undirected
+hellange,verre,8,undirected
+steinfort,verre,12,undirected
+dessin,fels,3,undirected
+dessin,monument funeraire,5,undirected
+beaufort,de velbruck,3,undirected
+beaufort,dessin,5,undirected
+dessin,eglise,7,undirected
+eglise,monument funeraire,3,undirected
+bernard d'orley,dessin,3,undirected
+clausen,ville haute,21,undirected
+dalheim,minerve,8,undirected
+cernunnus,niedercorn,4,undirected
+bois,st. celse,3,undirected
+bois,waldbredimus,5,undirected
+st. celse,waldbredimus,3,undirected
+st. ferreol,st. quirin,3,undirected
+atelier du potier schneider,nospelt,4,undirected
+attert,redange,7,undirected
+maison,titelberg,5,undirected
+dickweiler,pieces,4,undirected
+mercure,pierre,3,undirected
+luxembourg,prise,3,undirected
+bernard d'orley,h. gomand,3,undirected
+aigle romaine,dalheim,4,undirected
+grund,rham,15,undirected
+luxembourg,rham,33,undirected
+niboida,oronze,4,undirected
+bronze,hercule,5,undirected
+bronze,jupiter,4,undirected
+bronze,kiem,3,undirected
+bronze,dalheim,30,undirected
+bronze,lion,5,undirected
+bronze,diane,3,undirected
+bronze,mercure,7,undirected
+luxembourg,porte de treves,10,undirected
+erasm,lithographie,4,undirected
+ange,bois,9,undirected
+adoration,albatre,10,undirected
+adoration,mages,7,undirected
+chateau,clervaux,33,undirected
+chateau,eglise,12,undirected
+clervaux,eglise,10,undirected
+esch,sure,41,undirected
+chateau,wiltz,30,undirected
+bourglinster,chateau,53,undirected
+bourscheid,chateau,20,undirected
+bois,pieta,4,undirected
+bois,christ,4,undirected
+aalburg,beaufort,4,undirected
+aalburg,fortin,4,undirected
+aalburg,nommerlay,4,undirected
+beaufort,fortin,4,undirected
+beaufort,nommerlay,4,undirected
+fortin,nommerlay,4,undirected
+luxembourg,rue de la loge,13,undirected
+luxembourg,synagoque,13,undirected
+esch,esch sur alzette temple israelite,4,undirected
+echternach,vue generale,6,undirected
+echternach,parc,5,undirected
+bois,chateau,3,undirected
+bois,wiltz,3,undirected
+octroi,viaduc de la ville,3,undirected
+grund,remparts,4,undirected
+luxembourg,septfontaines,17,undirected
+facade,palais grand-ducal,5,undirected
+grund,viaduc,3,undirected
+rham,viaduc,3,undirected
+route,treves,6,undirected
+route,ville haute,4,undirected
+treves,ville haute,8,undirected
+luxembourg,treves,10,undirected
+clausen,mansfeld,6,undirected
+arsenal,luxembourg,8,undirected
+grand'rue,luxembourg,3,undirected
+corniche,luxembourg,6,undirected
+porte de treves,rham,3,undirected
+rham,tours,3,undirected
+bredewe,enner de steilen,3,undirected
+bredewe,marche-aux-poissons,4,undirected
+enner de steilen,marche-aux-poissons,12,undirected
+marche aux,marche-aux-poissons,3,undirected
+bifurcation,grund,3,undirected
+grund,plaetis,3,undirected
+enner de steilen,maison,4,undirected
+place du puits rouge,puits,18,undirected
+monterey,place d'armes,6,undirected
+bredewe,grund,14,undirected
+eich,pfaffenthal,14,undirected
+eich,porte,13,undirected
+pfaffenthal,porte,13,undirected
+clausen,vue generale,6,undirected
+clausen,pfaffenthal,8,undirected
+clausen,viaduc de,3,undirected
+alzette,pfaffenthal,16,undirected
+pfaffenthal,st. mathieu,11,undirected
+direction ville,viaduc de la ville,4,undirected
+grund,petrusse,6,undirected
+grund,viaduc du,4,undirected
+petrusse,vallee de la,21,undirected
+eglise du,grund,5,undirected
+grund,ville haute,48,undirected
+eglise,ville haute,5,undirected
+alzette,pont sur l'alzette,12,undirected
+grund,pont sur l'alzette,3,undirected
+alzette,ville haute,17,undirected
+pont sur l'alzette,ville haute,3,undirected
+chapelle st. quirin,facade,3,undirected
+pfaffenthal,ville haute,13,undirected
+clausen,eglise,11,undirected
+alzette,clausen,10,undirected
+clausen,pont sur l'alzette,3,undirected
+alzette,pont,7,undirected
+pfaffenthal,pont,11,undirected
+pont,ville haute,5,undirected
+eglise,quartier de l,9,undirected
+etabl,grund,5,undirected
+grund,montee de treves,7,undirected
+grund,neuenweg,6,undirected
+neudorf,porte de,4,undirected
+altmunster,clausen,3,undirected
+maison,pont,5,undirected
+grund,villehaute,3,undirected
+neuenweg,remparts,3,undirected
+clausen,grund,5,undirected
+portes,vauban,4,undirected
+eglise,ste cunegonde,4,undirected
+hotel,luxembourg,12,undirected
+echternach,tour sud,3,undirected
+echternach,pont,5,undirected
+echternach,procession,25,undirected
+pont,procession,3,undirected
+st. willibrord,stevens,3,undirected
+chateau,ruines,13,undirected
+chateau,vianden,34,undirected
+ruines,vianden,4,undirected
+bourscheid,ruines,5,undirected
+diekirch,eglise,5,undirected
+chateau,erpeldange,3,undirected
+roth,vianden,4,undirected
+oberwiltz,wiltz,22,undirected
+luxembourg,prise de,4,undirected
+gravure,luxembourg,3,undirected
+luxembourg,porte de thionville,3,undirected
+erasmy,luxembourg,4,undirected
+e. werling,luxembourg,6,undirected
+chateau,mansfeld,4,undirected
+echternach,place du marche,9,undirected
+ansembourg,chateau,22,undirected
+berg,chateau,3,undirected
+brandenbourg,chateau,5,undirected
+chateau,larochette,14,undirected
+chateau,meysembourg,7,undirected
+huile,portrait,9,undirected
+aquarelle,chapelle,3,undirected
+aquarelle,m. engels,6,undirected
+bois,st. donat,6,undirected
+bois,ste lucie,3,undirected
+lazare,resurrection,3,undirected
+bois,ste barbe,4,undirected
+dessin,j.b. fresez,4,undirected
+calvaire,crucifixion,5,undirected
+esalier,luxembourg,6,undirected
+esalier,monterey,6,undirected
+esalier,rampe,5,undirected
+luxembourg,monterey,8,undirected
+luxembourg,rampe,6,undirected
+monterey,rampe,5,undirected
+ceramique,poterie,18,undirected
+pierre,relief,23,undirected
+bois,vierge,19,undirected
+pierre,vierge a l'enfant,19,undirected
+corniche,remparts,3,undirected
+enner de steilen,maison dite,3,undirected
+relief,rue de la boucherie,3,undirected
+place du puits,place du puits rouge,3,undirected
+concert,place d'armes,4,undirected
+a. tremont,bronze,4,undirected
+a. tremont,lion,5,undirected
+bois,larochette,4,undirected
+bois,ste anne,8,undirected
+larochette,ste anne,3,undirected
+larochette,vierge,4,undirected
+ste anne,vierge,24,undirected
+construction,luxembourg,4,undirected
+construction,pont adolphe,31,undirected
+luxembourg,pont adolphe,18,undirected
+luxembourg,viaduc de la ville,6,undirected
+luxembourg,place guillaume,35,undirected
+luxembourg,marche-aux-poissons,44,undirected
+luxembourg,rue du marche,4,undirected
+luxembourg,vierge a l'enfant,43,undirected
+luxembourg,pieta,12,undirected
+luxembourg,st. andre,5,undirected
+grund,rue plaetis,17,undirected
+rost,rue de l'eau,6,undirected
+cathedrale,facade,4,undirected
+bredewe,rue large,10,undirected
+pierre,raville,4,undirected
+raville,rue/reine,3,undirected
+lentz,place d'armes,8,undirected
+clausen,kapell,3,undirected
+pfaffenthal,porte des bons,3,undirected
+eglise,hesperange,8,undirected
+eglise,ruines du chateau,7,undirected
+hesperange,ruines du chateau,17,undirected
+eglise,weimerskirch,5,undirected
+alzette,pulvermuhl,3,undirected
+alzette,vallee de l,3,undirected
+dieu,procession,3,undirected
+bourglinster,eglise,4,undirected
+eglise,ehnen,3,undirected
+behlenhof,junglinster,7,undirected
+junglinster,maison dupont,9,undirected
+consolatrix,eglise,6,undirected
+assiette,faience,24,undirected
+beyren,jeckels,3,undirected
+findel,luxembourg,4,undirected
+luxembourg,neuenweg,7,undirected
+clausen,luxembourg,83,undirected
+clausen,viaduc,7,undirected
+luxembourg,viaduc,4,undirected
+luxembourg,ville haute,28,undirected
+porte,tours,3,undirected
+glands,luxembourg,6,undirected
+glands,thungen,4,undirected
+luxembourg,thungen,5,undirected
+luxembourg,tours,5,undirected
+luxembourg,tour,12,undirected
+eglise,st. michel,39,undirected
+chapelle,mondorf,3,undirected
+esch,hauts-fourneaux,3,undirected
+ermitage,girst,9,undirected
+luxembourg,marche,6,undirected
+marche,place guillaume,4,undirected
+luxembourg,musee du luxembourg,33,undirected
+chapelle,lauterborn,7,undirected
+glands,trois,3,undirected
+luxembourg,trois,3,undirected
+faience,luxembourg,9,undirected
+adoration,waldbredimus,5,undirected
+luxembourg,petrusse,18,undirected
+montee de la,petrusse,10,undirected
+montee de la,vierges,5,undirected
+petrusse,vierges,5,undirected
+bois,mondorf,3,undirected
+mondorf,vierge,3,undirected
+autel,vierge,6,undirected
+bois,girst,8,undirected
+bois,st. roch,5,undirected
+luxembourg,ste anne,6,undirected
+luxembourg,vierge,15,undirected
+luxembourg,st. adrien,3,undirected
+luxembourg,porte neuve,6,undirected
+enner de steilen,luxembourg,5,undirected
+luxembourg,rue de la boucherie,4,undirected
+coin rue,luxembourg,4,undirected
+adoration,luxembourg,5,undirected
+luxembourg,route de treves,3,undirected
+luxembourg,marche aux herbes,10,undirected
+luxembourg,place d'armes,14,undirected
+clairefontaine,luxembourg,7,undirected
+grund,st. andre,4,undirected
+luxembourg,rue plaetis,12,undirected
+rue plaetis,st. andre,3,undirected
+athenee,cour,3,undirected
+luxembourg,monastere,8,undirected
+grund,pieta,11,undirected
+luxembourg,montee de treves,9,undirected
+montee de treves,pieta,7,undirected
+luxembourg,rue chimay,9,undirected
+cathedrale,luxembourg,17,undirected
+eglise,orley,3,undirected
+junglinster,orley,3,undirected
+bassenheim,walpot,4,undirected
+bas-relief,luxembourg,4,undirected
+bourscheid,stolzembourg,3,undirected
+hesperange,ruines,7,undirected
+echternach,escalier,3,undirected
+chapelle,oberschlinder,4,undirected
+altrier,chene,5,undirected
+altrier,hersberg,3,undirected
+chene,hersberg,3,undirected
+bourglinster,cour,4,undirected
+chateau,cour,10,undirected
+fondation,pescatore,9,undirected
+eglise,koerich,28,undirected
+koerich,ruines du chateau,7,undirected
+echternach,inscription,9,undirected
+chateau,luxembourg,31,undirected
+chateau,septfontaines,23,undirected
+chateau,vue generale,14,undirected
+avenue de la liberte,luxembourg,9,undirected
+occupation,sous l,3,undirected
+luxembourg,palais grand-ducal,21,undirected
+esch,ruines,5,undirected
+oesling,paysage,7,undirected
+echternach,orangerie,12,undirected
+casino,luxembourg,5,undirected
+athenee,boulevard roosevelt,3,undirected
+athenee,luxembourg,3,undirected
+boulevard roosevelt,luxembourg,9,undirected
+forge,luxembourg,5,undirected
+luxembourg,porte,19,undirected
+chapelle,eglise,9,undirected
+chapelle,esch,5,undirected
+eglise,esch,14,undirected
+hockelstour,vianden,5,undirected
+choeur,stalles panneau,11,undirected
+pierre,tomb,5,undirected
+al gass,porte d'entree,3,undirected
+a blumen,al gass,3,undirected
+a blumen,wilhelmy,3,undirected
+al gass,wilhelmy,4,undirected
+aleleisen,dele,3,undirected
+aleleisen,gass,3,undirected
+dele,gass,3,undirected
+kirtzebach,maison,3,undirected
+chateau,hockelstour,3,undirected
+chateau,pont sur l'our,4,undirected
+jean nepomucene,pont sur l'our,3,undirected
+autel,eglise,32,undirected
+autel,eglise st. nicolas,3,undirected
+chapelle,vue generale,4,undirected
+chapelle,facade,9,undirected
+chapelle,pieta,4,undirected
+grand,palais,4,undirected
+grand,salle des chevaliers,3,undirected
+palais,salle des chevaliers,3,undirected
+fonte,taque,4,undirected
+adam et,paradis,3,undirected
+bois,panneau sculpte,3,undirected
+armoire,bois,4,undirected
+porte d'entree,roth,3,undirected
+clocher,eglise,15,undirected
+eglise,relief,6,undirected
+choeur,eglise,17,undirected
+eglise,st. mathieu,5,undirected
+calvaire,eglise,3,undirected
+eglise,vierge,17,undirected
+eglise,interieur id,3,undirected
+eglise,vierge a l'enfant,13,undirected
+diekirch,eglise st. laurent,29,undirected
+diekirch,nelcheswe,3,undirected
+echternach,pierre,78,undirected
+pierre,sculpture,6,undirected
+luxembourg,st. maximin,7,undirected
+porte st. nicolas,remich,3,undirected
+leonardo,tandel,5,undirected
+maison,vianden,7,undirected
+luxembourg,weier,6,undirected
+expos,luxembourg,5,undirected
+luxembourg,palais municipal,4,undirected
+eglise st. michel,luxembourg,4,undirected
+clausen,platz,6,undirected
+luxembourg,platz,6,undirected
+clausen,jacob,6,undirected
+jacob,luxembourg,5,undirected
+echternach,procession dansante,4,undirected
+albatre,relief,4,undirected
+nospelt,poterie,29,undirected
+corniche,grund,8,undirected
+luxembourg,remparts,6,undirected
+luxembourg,porte mansfeld,8,undirected
+bredewe,luxembourg,5,undirected
+bredewe,porte,3,undirected
+casernes,luxembourg,6,undirected
+adoration,montee de treves,3,undirected
+luxembourg,vue generale,10,undirected
+pfaffenthal,vue generale,6,undirected
+eich,luxembourg,20,undirected
+eich,vue generale,4,undirected
+malades,pfaffenthal,3,undirected
+luxembourg,rue des tanneurs,5,undirected
+pfaffenthal,rue des tanneurs,9,undirected
+eglise,pfaffenthal,17,undirected
+maison,pierre,6,undirected
+dalheim,epone,4,undirected
+dalheim,pierre,16,undirected
+epone,pierre,3,undirected
+minerve,pierre,4,undirected
+hieromont,pierre,5,undirected
+bronze,huile,4,undirected
+bronze,itzig,5,undirected
+aiguiere,faience,4,undirected
+bois,millo,3,undirected
+ansicht,c.w. selig,6,undirected
+ansicht,luxembourg,6,undirected
+c.w. selig,luxembourg,9,undirected
+luxembourg,plan de la forteresse,4,undirected
+dalheim,gallo-rom,6,undirected
+gallo-rom,hellange,3,undirected
+gallo-rom,steinfort,4,undirected
+schieren,verre,3,undirected
+gallo-rom,verre,4,undirected
+steinfort,vase a,3,undirected
+grece,italie,7,undirected
+jean l'avecigle,monnaie,3,undirected
+bronze,porte renaissance detail,3,undirected
+portrait,seimetz,4,undirected
+huile,mett hoffmann,3,undirected
+escalier facade sud,mascaron,4,undirected
+dyonisos,pierre,3,undirected
+jardin,pierre,8,undirected
+jardin,sculpture,3,undirected
+pierre,sculptee,7,undirected
+pierre,satyre,3,undirected
+jardin,sphynx,3,undirected
+j.g. strock,peinture,3,undirected
+aquarelle,c.w. selig,3,undirected
+aquarelle,luxembourg,12,undirected
+aquarelle,plume,3,undirected
+luxembourg,plume,4,undirected
+aquarelle,grund,9,undirected
+c.w. selig,grund,3,undirected
+j. neumann,peinture,3,undirected
+jos. kutter,peinture,9,undirected
+piranesi,rome,3,undirected
+j.b. fresez,luxembourg,6,undirected
+luxembourg,parc,3,undirected
+lithographie,luxembourg,8,undirected
+christ,peinture,4,undirected
+l. kuschmann,peinture,3,undirected
+dom. lang,peinture,6,undirected
+peinture,portrait,7,undirected
+dessus,echternach,4,undirected
+dessus,peinture,3,undirected
+echternach,peinture,10,undirected
+echternach,refuge d,8,undirected
+peinture,refuge d,5,undirected
+j. schaack,peinture,13,undirected
+marinelli,peinture,3,undirected
+paysage,peinture,10,undirected
+luxembourg,mansfeld,8,undirected
+harry rabinger,peinture,6,undirected
+luxembourg,nic. liez,7,undirected
+neuenweg,pfaffenthal,3,undirected
+chateau,lithographie,5,undirected
+b. brincour,pastel,15,undirected
+jos. kutter,portrait,3,undirected
+p. blanc,portrait,5,undirected
+p. blanc,peinture,8,undirected
+aquarelle,weis,16,undirected
+a. thyes,peinture,5,undirected
+ardennes,peinture,7,undirected
+g. oppenheim,peinture,8,undirected
+j.p. beckius,peinture,8,undirected
+peinture,reckinger,3,undirected
+maison,v. hugo,6,undirected
+pont,v. hugo,3,undirected
+pont,vianden,5,undirected
+v. hugo,vianden,7,undirected
+aquarelle,j.b. fresez,5,undirected
+chateau,esch,14,undirected
+j.p. lamboray,peinture,3,undirected
+josy meyers,peinture,5,undirected
+grund,maison,5,undirected
+grund,weis,3,undirected
+jos. kutter,paysage de neige,3,undirected
+paysage de neige,peinture,3,undirected
+e. kurth,peinture,3,undirected
+grav,luxembourg,3,undirected
+luxembourg,peinture,8,undirected
+adolphe,luxembourg,4,undirected
+ferd. d'huart,peinture,9,undirected
+g. oppenheim,paysage,3,undirected
+aquarelle,jos. kutter,5,undirected
+klopp,nico klopp,9,undirected
+klopp,peinture,3,undirected
+klopp,remich,5,undirected
+nico klopp,peinture,3,undirected
+f. seimetz,peinture,4,undirected
+adoration,rois mages,15,undirected
+peinture,verre,34,undirected
+clervaux,peinture,3,undirected
+ardennes,g. oppenheim,4,undirected
+dessin,vianden,3,undirected
+j. noerdinger,peinture,4,undirected
+j.b. fresez,portrait,8,undirected
+dessin,grund,5,undirected
+j. dasbourg,peinture,3,undirected
+maison,stele,4,undirected
+chapiteau,pierre,5,undirected
+ceramique,italie,4,undirected
+eischen,terra,3,undirected
+marbre,rhodes,7,undirected
+bois,vierge a l'enfant,20,undirected
+bois,grund,16,undirected
+bois,chapelle st. quirin,7,undirected
+bois,st. ferreol,3,undirected
+chapelle st. quirin,grund,26,undirected
+chapelle st. quirin,st. ferreol,5,undirected
+grund,st. ferreol,3,undirected
+bois,st. quirin,4,undirected
+chapelle st. quirin,st. quirin,6,undirected
+chaise,vianden,3,undirected
+ansembourg,chapelle mont-marie: facade,3,undirected
+chateau,pierre,7,undirected
+chateau,hollenfels,15,undirected
+luxembourg,maison des merciers,5,undirected
+luxembourg,portail,14,undirected
+luxembourg,rue n.-dame,12,undirected
+eglise,septfontaines,10,undirected
+pierre,septfontaines,6,undirected
+rollingen,septfontaines,5,undirected
+egl. des trinitaires,vianden,8,undirected
+vianden,vierge,4,undirected
+autel,vianden,5,undirected
+luxembourg,palais de justice,8,undirected
+gallo-rom,pierre,22,undirected
+bronze,mich,3,undirected
+albatre,rois mages,6,undirected
+bois,st. dominique,3,undirected
+dessin,luxembourg,12,undirected
+chateau,dommeldange,8,undirected
+d. rausch,erasmy,6,undirected
+clausen,rham,5,undirected
+rham,ville haute,5,undirected
+luxembourg,ste sophie,9,undirected
+alzette,trace de l,3,undirected
+fortification,jamez,9,undirected
+fortification,lting,9,undirected
+fortification,luxembourg,9,undirected
+fortification,muhr,9,undirected
+fortification,plan de la ville,9,undirected
+jamez,lting,9,undirected
+jamez,luxembourg,9,undirected
+jamez,muhr,9,undirected
+jamez,plan de la ville,9,undirected
+lting,luxembourg,9,undirected
+lting,muhr,9,undirected
+lting,plan de la ville,9,undirected
+luxembourg,muhr,9,undirected
+luxembourg,plan de la ville,11,undirected
+muhr,plan de la ville,9,undirected
+plan,reduit,4,undirected
+lambert,plan,3,undirected
+bois,escalier tournant,3,undirected
+course,jean jacoby,3,undirected
+faience,viezbatti,7,undirected
+cafetiere,faience,12,undirected
+dessin,mullerthal,4,undirected
+marienthalerhof,pierre,4,undirected
+marienthalerhof,vierge a l'enfant,4,undirected
+marbre,torso de jeune fille,6,undirected
+rhodes,torso de jeune fille,6,undirected
+huile,j.b. fresez,11,undirected
+fetschenhof,luxembourg,18,undirected
+luxembourg,villehaute,3,undirected
+st. jean nepomucene,wiltz,3,undirected
+chapelle,chateau,8,undirected
+christ,jardin des oliviers,4,undirected
+echternach,hospice,3,undirected
+vue generale,wiltz,7,undirected
+ansembourg,nouveau,3,undirected
+aspelt,chateau,6,undirected
+bettange,mess,4,undirected
+brandenbourg,eglise,4,undirected
+brandenbourg,ruines du chateau,7,undirected
+hesperange,pont,5,undirected
+pont,ruines du chateau,3,undirected
+alzette,hesperange,3,undirected
+beaufort,ruines du chateau,13,undirected
+ancien,chateau,3,undirected
+chateau,tour,4,undirected
+eglise,inscription,5,undirected
+inscription,pierre,12,undirected
+junglinster,pierre,11,undirected
+eglise,troisvierges,12,undirected
+eglise,vierges,3,undirected
+chateau,sanem,5,undirected
+chateau,tornaco,3,undirected
+sanem,tornaco,3,undirected
+chateau,heisdorf,6,undirected
+chateau,wintrange,4,undirected
+beaufort,chateau,20,undirected
+birtrange,chateau,6,undirected
+clausen,malakoff,5,undirected
+clausen,porte,4,undirected
+neuenweg,ville haute,3,undirected
+luxembourg,porte des trois-tours,3,undirected
+luxembourg,place du puits rouge,17,undirected
+luxembourg,maison,7,undirected
+chapelle,grund,6,undirected
+alzette,eglise,5,undirected
+luxembourg,wenceslas,4,undirected
+grund,pont du chateau,4,undirected
+luxembourg,pont du chateau,7,undirected
+luxembourg,pont adolpho avec au fond,3,undirected
+bastion,luxembourg,14,undirected
+petrusse,pont adolphe,3,undirected
+foire dite,luxembourg,5,undirected
+foire dite,schueberfoer,5,undirected
+luxembourg,schueberfoer,5,undirected
+esch,immaculee,3,undirected
+gare,luxembourg,36,undirected
+luxembourg,vallee de la,6,undirected
+clausen,montee de,4,undirected
+erasmy,lithographie,5,undirected
+luxembourg,pulvermuhl,3,undirected
+luxembourg,verlorenkost,4,undirected
+petrusse,viaduc de la ville,3,undirected
+echternach,pavillon,6,undirected
+eglise,pieta,11,undirected
+eglise,tuntange,5,undirected
+pieta,tuntange,3,undirected
+grevenmacher,vierge a l'enfant,3,undirected
+jobard,madou,3,undirected
+chateau,portail,4,undirected
+ansembourg,portail,3,undirected
+chateau,facade,11,undirected
+esch,facade,5,undirected
+chateau,schoenfels,3,undirected
+chateau,mersch,6,undirected
+berg,colmar,5,undirected
+mullerthal,schessentempel,6,undirected
+belair,echternach,11,undirected
+belair,hotel,10,undirected
+belair,vue generale,3,undirected
+echternach,hotel,13,undirected
+hotel,vue generale,3,undirected
+france,luxembourg,4,undirected
+duche,luxembourg,8,undirected
+chateau,fischbach,7,undirected
+bettembourg,chateau,6,undirected
+bourscheid,ruines du chateau,11,undirected
+crehange,larochette,7,undirected
+larochette,ruines du chateau,3,undirected
+forteresse,luxembourg,7,undirected
+eglise,vianden,10,undirected
+mart,vianden,3,undirected
+luxembourg,nassau,7,undirected
+luxembourg,procession,12,undirected
+chapelle,st. quirin,4,undirected
+parc,pavillon,3,undirected
+bernard del,luxembourg,3,undirected
+dirbach,sure,4,undirected
+eglise,vue sur l,8,undirected
+goebelsmuhle,sure,5,undirected
+goebelsmuhle,wiltz,3,undirected
+eglise,hosingen,3,undirected
+eglise,mersch,7,undirected
+septfontaines,simmern,7,undirected
+eglise,wiltz,7,undirected
+chateau,oberwiltz,14,undirected
+oberwiltz,vue generale,5,undirected
+eglise,pont,6,undirected
+eglise,ruines,7,undirected
+ruines du chateau,useldange,3,undirected
+choeur,junglinster,5,undirected
+eglise,zitzwitz,3,undirected
+junglinster,zitzwitz,3,undirected
+pierre,zitzwitz,3,undirected
+nospel,poterie,4,undirected
+coecke,crucifixion,4,undirected
+coecke,van aalst,3,undirected
+crucifixion,van aalst,3,undirected
+gentile da fabiano,vierge a l'enfant,3,undirected
+pont sur la moselle,remich,3,undirected
+aquarelle,ehnen,3,undirected
+eglise,portail,14,undirected
+luxembourg,st. michel,41,undirected
+clausen,faubourg,3,undirected
+luxembourg,marche-aux-herbes,3,undirected
+bredewe,corniche,5,undirected
+luxembourg,"pont dit ""stirchen",3,undirected
+alzette,casernes,4,undirected
+alzette,maison,4,undirected
+clausen,porte mansfeld,20,undirected
+pfaffenthal,portes,5,undirected
+pfaffenthal,rue des tisserands,3,undirected
+chapelle,longsdorf,6,undirected
+chapelle,marxberg,7,undirected
+longsdorf,marxberg,9,undirected
+trinitaires,vianden,11,undirected
+septfontaines,tomb,3,undirected
+eglise,waldbredimus,10,undirected
+pont sur l'our,vianden,6,undirected
+beaufort,ruines,4,undirected
+luxembourg,rue louvigny,4,undirected
+demolition,luxembourg,3,undirected
+demolition,pfaffenthal,3,undirected
+adoration,grund,3,undirected
+adoration,rois,6,undirected
+eglise,facade,28,undirected
+eglise,walferdange,3,undirected
+luxembourg,strockekapell,4,undirected
+pierre,vierge,6,undirected
+relief,vierge,4,undirected
+echternach,luxembourg,6,undirected
+luxembourg,paul eyschen,4,undirected
+paul eyschen,rue chimay,4,undirected
+facade,luxembourg,13,undirected
+clausen,nouveau pont en cours,3,undirected
+luxembourg,nouveau pont en cours,3,undirected
+grund,vierge,8,undirected
+marche-aux-poissons,musee du luxembourg,6,undirected
+bois,jesus,4,undirected
+bois,st. antoine,6,undirected
+jesus,st. antoine,3,undirected
+bois,immaculee,5,undirected
+diekirch,st. laurent,5,undirected
+echternach,pont sur la sure,4,undirected
+echternach,eglise,11,undirected
+echternach,strauss,3,undirected
+echternach,porte d'entree,3,undirected
+maison,porte d'entree,4,undirected
+ehnen,pont a dos d'ane,9,undirected
+esch,ruines du chateau,4,undirected
+larochette,roebe,4,undirected
+maison,roebe,4,undirected
+luxembourg,palier,3,undirected
+palais grand-ducal,palier,4,undirected
+luxembourg,palais,4,undirected
+cathedrale,jube,7,undirected
+jube,luxembourg,12,undirected
+luxembourg,rue de la congregation,3,undirected
+petrusse,viaduc,3,undirected
+marche,marche-aux-poissons,12,undirected
+luxembourg,rue du st. esprit,11,undirected
+luxembourg,plateau du rham,11,undirected
+grund,rue large,5,undirected
+luxembourg,rue large,6,undirected
+grund,prisons,4,undirected
+grund,rue munster,11,undirected
+luxembourg,rue munster,7,undirected
+prisons,rue munster,5,undirected
+chapelle,luxembourg,13,undirected
+fonte,relief,3,undirected
+eglise,luxembg.-grund,3,undirected
+eglise,noire,7,undirected
+luxembourg,pfaffental,3,undirected
+cimetiere,luxembourg,4,undirected
+machtum,moselle,4,undirected
+moselle,stadtbredimus,4,undirected
+maison,remich,3,undirected
+pierre,remich,3,undirected
+eglise,mise au tombeau,3,undirected
+chateau,porte d'entree,9,undirected
+eglise,niederwiltz,8,undirected
+niederwiltz,wiltz,9,undirected
+luxembourg,rost,4,undirected
+luxembourg,rue du,3,undirected
+rost,rue du,3,undirected
+dessin,h. gomand,4,undirected
+juliane de boulay,orley,3,undirected
+beaufort,chapelle,8,undirected
+chapelle,dessin,4,undirected
+chapelle,echternach,12,undirected
+chateau,dessin,5,undirected
+dessin,echternach,8,undirected
+beaufort,eglise,7,undirected
+echternach,mohr de waldt,4,undirected
+eglise,mompach,5,undirected
+biwer,dessin,4,undirected
+biwer,eglise,4,undirected
+chapelle,mohr de waldt,3,undirected
+dessin,mohr de waldt,3,undirected
+biwer,rindschleiden,3,undirected
+eglise,rindschleiden,36,undirected
+chapelle,girst,7,undirected
+eglise,holler,28,undirected
+huile,josy meyers,3,undirected
+chateau,crehange,5,undirected
+larochette,pierre,3,undirected
+aquarelle,e. werling,3,undirected
+christnach,eglise,5,undirected
+bois,christnach,4,undirected
+beaufort,bois,4,undirected
+bois,chapelle,8,undirected
+chapelle,vierge,10,undirected
+echternach,vierge a l'enfant,8,undirected
+consdorf,scheidgen,4,undirected
+maison miller,meesch,3,undirected
+maison miller,rippig,3,undirected
+meesch,rippig,3,undirected
+chapelle,hersberg,4,undirected
+chapelle,vierge a l'enfant,7,undirected
+breidweiler,consdorf,3,undirected
+bettendorf,eglise,4,undirected
+eglise,station,3,undirected
+ettelbruck,mise au tombeau,3,undirected
+brucherhof,ermisdorf,4,undirected
+gilsdorf,p. neuen-nickers,4,undirected
+chapelle,grenzingen,3,undirected
+longsdorf,sinner,3,undirected
+j. faust,longsdorf,5,undirected
+liesch,reichsdorf,3,undirected
+chapelle,savelborn,3,undirected
+berchem,j. rouster,3,undirected
+berchem,schieren,3,undirected
+j. rouster,schieren,3,undirected
+berens,moulin,4,undirected
+berens,schieren,4,undirected
+moulin,schieren,4,undirected
+bois,pierre,3,undirected
+chapelle,hostert,7,undirected
+brandenbourg,clervaux,4,undirected
+hellange,mosaique,3,undirected
+mosaique,verre,3,undirected
+bois,linden,10,undirected
+dessin,e. werling,5,undirected
+dessin,maison,3,undirected
+chapeau,platre,3,undirected
+chapeau,wercollier buste d'homme,3,undirected
+platre,wercollier buste d'homme,3,undirected
+echternach,limpach,3,undirected
+christ,pierre,3,undirected
+pierre,st. paul,3,undirected
+eglise,interieur (nef,3,undirected
+clausen,pierre,7,undirected
+m. stoffel,pierre,4,undirected
+huile,luxembourg,5,undirected
+bois,schmettenhaff,3,undirected
+bettange,messe,3,undirected
+patinage au,weier,5,undirected
+luxembourg,n.d. de,3,undirected
+place du puits rouge,procession,7,undirected
+ostensoir,procession,3,undirected
+luxembourg,st. mathieu,4,undirected
+luxembourg,menager,3,undirected
+menager,pfaffenthal,4,undirected
+menager,rue laurent,4,undirected
+pfaffenthal,rue laurent,3,undirected
+clausen,parc,3,undirected
+front du grunewald,plan en,4,undirected
+front du grunewald,relief,4,undirected
+luxembourg,plan en,5,undirected
+plan en,relief,12,undirected
+plan en,weydert,3,undirected
+aspelt,pierre,3,undirected
+dessin,jos. kutter,13,undirected
+hollerich,maison bestgen,5,undirected
+bech,frisange,3,undirected
+luxembourg,monument du souvenier,3,undirected
+bock,luxembourg,19,undirected
+cercueil,luxembourg,3,undirected
+crypte,luxembourg,3,undirected
+pierrefonds,salle des preuses,3,undirected
+eglise,rouen,3,undirected
+cenotaphe,jean l'aveugle,5,undirected
+cenotaphe,pleureuse,3,undirected
+jean l'aveugle,pleureuse,3,undirected
+cenotaphe,restaurateurs,5,undirected
+parler,peter,5,undirected
+cercueil,sarre,3,undirected
+face,luxembourg,3,undirected
+crecy,monument,4,undirected
+paul,pierre,15,undirected
+cuivre,dore,5,undirected
+lithographie,nic. liez,9,undirected
+autel,grund,7,undirected
+grund,noire,6,undirected
+noire,vierge,6,undirected
+eglise,vierge noire,4,undirected
+grund,vierge noire,5,undirected
+luxembourg,vierge noire,4,undirected
+egl. st. michel,luxembourg,3,undirected
+nic. liez,septfontaines,3,undirected
+luxembourg,ste parente,5,undirected
+rue de l'eau,ste parente,3,undirected
+echternach,vierge,4,undirected
+basilique,echternach,20,undirected
+echternach,paul,8,undirected
+chap de la vierge,echternach,3,undirected
+echternach,st. willibrord,8,undirected
+ange,echternach,3,undirected
+neukirch,vianden,3,undirected
+vianden,vierge a l'enfant,10,undirected
+dalheim,eglise,16,undirected
+marienthal,prieure de,3,undirected
+luxembourg,waleran,4,undirected
+luxembourg,v de,3,undirected
+ermesinde,luxembourg,3,undirected
+eifel,ruines du chateau,3,undirected
+chartres,vitrail,3,undirected
+chateau,falkenstein,3,undirected
+bois,winckrange,3,undirected
+vierge a l'enfant,winckrange,3,undirected
+diekirch,thirifay,5,undirected
+chateau,nic. liez,3,undirected
+clervaux,lorette,6,undirected
+hiver,jeune femme,3,undirected
+eglise st. michel,portail,3,undirected
+maison des merciers,rue de la loge,3,undirected
+palais municipal,place d'armes,10,undirected
+clausen,p.e. de mansfeld,5,undirected
+nouveau,pfaffenthal,3,undirected
+ansembourg,sculpture,3,undirected
+pfaffenthal,trois,3,undirected
+refuge,st. maximin,3,undirected
+clausen,tour,5,undirected
+malakoff,tour,3,undirected
+fusain,portrait,3,undirected
+dessin,pierre,3,undirected
+boulevard roosevelt,cathedrale,8,undirected
+luxembourg,viadue de la ville,5,undirected
+assomption,tableau,3,undirected
+direction ville,luxembourg,6,undirected
+direction ville,rue large,3,undirected
+luxembourg,rue wiltheim,10,undirected
+luxembourg,rue du fosse,12,undirected
+luxembourg,puits,8,undirected
+immaculee,luxembourg,5,undirected
+lentz,mon. dicks,5,undirected
+mon. dicks,place d'armes,5,undirected
+avenue de la liberte,hotel,3,undirected
+procession,puits,3,undirected
+luxembourg,napoleon,6,undirected
+luxembourg,patineurs,3,undirected
+patineurs,weier,3,undirected
+grund,portail,5,undirected
+grund,napoleon,3,undirected
+grund,route de treves,3,undirected
+pieta,route de treves,3,undirected
+pfaffenthal,porte des bons-malades,4,undirected
+legation,luxembourg,3,undirected
+coin d,luxembourg,4,undirected
+illumination,luxembourg,3,undirected
+luxembourg,mise au tombeau,5,undirected
+charly,luxembourg,6,undirected
+charly,pont adolphe,6,undirected
+charly,train,4,undirected
+luxembourg,train,4,undirected
+pont adolphe,train,4,undirected
+corniche,ville haute,3,undirected
+plateau du rham,tours,5,undirected
+eglise,presbytere,3,undirected
+ganterie reinhard,grund,3,undirected
+caserne,grund,3,undirected
+ganterie reinhard,ville haute,3,undirected
+hospice,rham,3,undirected
+bains,mondorf,12,undirected
+bains,pergola,3,undirected
+mondorf,pergola,3,undirected
+alzette,bonnevoie,5,undirected
+caserne du st. esprit,grund,4,undirected
+gare,mersch,3,undirected
+luxembourg,passerelle,3,undirected
+cafe de la,gare,3,undirected
+pfaffenthal,viaduc du,3,undirected
+faubourg,grund,4,undirected
+mersch,tour st. michel,3,undirected
+pfaffenthal,vauban,3,undirected
+silhouette de la,ville haute,3,undirected
+differdange,eglise,6,undirected
+luxembourg,marche aux,3,undirected
+athenee,cathedrale,3,undirected
+moulage,pise,4,undirected
+hollenfels,poterie,3,undirected
+ferd. d'huart,huile,3,undirected
+mondorf,redressement,3,undirected
+chateau de blockhausen,colmar-berg,20,undirected
+dessin,h. divo,13,undirected
+greiveldange,h. divo,3,undirected
+dessin,remich,4,undirected
+h. divo,remich,5,undirected
+dessin,stadtbredimus,3,undirected
+h. divo,stadtbredimus,3,undirected
+jardin collart,luxembourg,5,undirected
+jardin collart,marche-aux-poissons,5,undirected
+jardin collart,musee du luxembourg,5,undirected
+jardin collart,sous-sol,5,undirected
+jardin collart,tour,5,undirected
+luxembourg,sous-sol,5,undirected
+marche-aux-poissons,sous-sol,5,undirected
+marche-aux-poissons,tour,5,undirected
+musee du luxembourg,sous-sol,5,undirected
+musee du luxembourg,tour,5,undirected
+sous-sol,tour,5,undirected
+pieta,wolwelange,4,undirected
+diekirch,mosaique,15,undirected
+hauts-fourneaux,steinfort,3,undirected
+autriche,quint,3,undirected
+avioth,vue sur la basilique,4,undirected
+marville,st. hilaire,4,undirected
+eisenbach,vierge a l'enfant,4,undirected
+buchholtz,dalheim,3,undirected
+pierre,rosmerta,3,undirected
+cuir,tapisserie en,3,undirected
+contern,eperon barre,4,undirected
+pierre,pieta,3,undirected
+luxembourg,plan de,10,undirected
+eglise,rue de la congregation,3,undirected
+eglise,trinite,6,undirected
+clausen,relief,9,undirected
+porte mansfeld,relief,9,undirected
+eglise,munshausen,31,undirected
+pont a dos d'ane,stolzembourg,4,undirected
+faience,impression,3,undirected
+constitution,luxembourg,6,undirected
+luxembourg,monument,3,undirected
+echternach,pieta,3,undirected
+echternach,offensive,11,undirected
+echternach,rundstedt,11,undirected
+offensive,rundstedt,11,undirected
+echternach,marche,3,undirected
+abbaye,echternach,3,undirected
+hotel,r. notre-dame,4,undirected
+luxembourg,r. notre-dame,3,undirected
+platz,porte mansfeld,4,undirected
+coin pittoresque,vianden,14,undirected
+clausen,ste cunegonde,3,undirected
+eglise,hollerich,3,undirected
+hollerich,luxembourg,6,undirected
+eglise,trinitaires,7,undirected
+luxembourg,marche aux-poissons,5,undirected
+direction cathedrale,rue de l'eau,5,undirected
+immaculee,rue chimay,3,undirected
+luxembourg,rue du cure,7,undirected
+grund,montee du rham,4,undirected
+eglise,steinsel,3,undirected
+groupe,luxembourg,3,undirected
+groupe,napoleon,3,undirected
+luxembourg,rue sigefroi,15,undirected
+luxembourg,refuge d,4,undirected
+direction puits,place du puits rouge,3,undirected
+luxembourg,monument du souvenir,3,undirected
+kiem,luxembourg,6,undirected
+plateau du rham,porte de treves,5,undirected
+eglise,hamm,3,undirected
+eglise,lannen,29,undirected
+autel,lannen,4,undirected
+chateau,koerich,22,undirected
+chateau,vue partielle,5,undirected
+coin pittoresque,egl. des trinitaires,3,undirected
+luxembourg,refuge d'orval,3,undirected
+grand'rue,place du puits rouge,3,undirected
+eglise,porte d. bons-malades,3,undirected
+pfaffenthal,porte d. bons-malades,3,undirected
+peinture,vierge de douleur,3,undirected
+verre,vierge de douleur,3,undirected
+bois,wincrange,3,undirected
+vierge a l'enfant,wincrange,5,undirected
+monastere,ste sophie,3,undirected
+monastere,vierge a l'enfant,3,undirected
+ste sophie,vierge a l'enfant,3,undirected
+luxembourg,vierge consolatrice,3,undirected
+grund,vierge a l'enfant,11,undirected
+huile,ostende,3,undirected
+ostende,pignon,4,undirected
+coryse,kieffer,5,undirected
+huile,kieffer,3,undirected
+gouache,j. p. junius,4,undirected
+composition,huile,7,undirected
+resurrection,steinsel,7,undirected
+luxembourg,sculpture,6,undirected
+hollerich,pierre,5,undirected
+hollerich,vierge a l'enfant,4,undirected
+bronze,luxembourg,3,undirected
+bronze,relief,3,undirected
+echternach,willibrord,5,undirected
+bloc,luxembourg,5,undirected
+buchholz,dalheim,3,undirected
+bourse,vierge a l'enfant,3,undirected
+inscription,luxembourg,3,undirected
+dalheim,filsdorf,4,undirected
+ambon,echternach,3,undirected
+albatre,marienthal,4,undirected
+eglise,recollets,4,undirected
+pfaffental,pierre,5,undirected
+hollerich,ste apolline,3,undirected
+luxembourg,ste apolline,3,undirected
+pierre,ste apolline,3,undirected
+eisenbach,vierge,3,undirected
+luxembourg,marie-adelaide de luxembourg,25,undirected
+adoration,bergers,3,undirected
+florence,musee national,4,undirected
+ivoire,pyxide,4,undirected
+calvaire,strassen,3,undirected
+koerich,pieta,7,undirected
+assomption,eglise,6,undirected
+eglise,immaculee,13,undirected
+eglise,itzig,3,undirected
+immaculee,itzig,3,undirected
+hospice,pfaffenthal,4,undirected
+annonciation,eglise,3,undirected
+assomption,elvange,3,undirected
+eglise,obercorn,3,undirected
+grevenmacher,jardin baxeras,3,undirected
+musee du luxembourg,pierre,4,undirected
+heisdorf,vierge a l'enfant,3,undirected
+panneau,peinture,3,undirected
+egl. des trinitaire,vianden,3,undirected
+egl. des trinitaire,vierge a l'enfant,3,undirected
+luxembourg,musee diocesain,4,undirected
+assise,vierge a l'enfant,5,undirected
+eglise,medernach,3,undirected
+merscheid,vierge a l'enfant,4,undirected
+assise,luxembourg,4,undirected
+assise,grund,3,undirected
+eglise,saeul,47,undirected
+autel,troisvierges,3,undirected
+adoration,marienthal,3,undirected
+eglise,larochette,4,undirected
+egl. st. nicolas,vianden,3,undirected
+chapelle,hosingen,5,undirected
+hosingen,vierge,3,undirected
+florence,ivoire,3,undirected
+florence,luxembourg,3,undirected
+florence,p. jesuites de,3,undirected
+florence,pyxide,3,undirected
+ivoire,luxembourg,3,undirected
+ivoire,musee national,3,undirected
+ivoire,p. jesuites de,3,undirected
+luxembourg,musee national,3,undirected
+luxembourg,p. jesuites de,3,undirected
+luxembourg,pyxide,3,undirected
+musee national,p. jesuites de,3,undirected
+musee national,pyxide,3,undirected
+p. jesuites de,pyxide,3,undirected
+autel,consolatrix,3,undirected
+eglise,st. hubert,6,undirected
+clocher,consdorf,3,undirected
+consdorf,eglise,3,undirected
+eglise,herborn,3,undirected
+dickweiler,eglise,4,undirected
+chapelle,ermitage,5,undirected
+autel,chapelle,9,undirected
+chapelle,consolatrix,3,undirected
+gare,place de la gare,28,undirected
+maison werling,rue sigefroi,3,undirected
+hotel de ville,place guillaume,3,undirected
+bonnevoie,eglise,3,undirected
+jean de raville,septfontaines,5,undirected
+kirchberg,luxembourg,3,undirected
+facade,trumeau,4,undirected
+espagne,philippe,4,undirected
+ansembourg,mont,3,undirected
+assomption,sculpture,6,undirected
+sculpture,vierge a l'enfant,20,undirected
+chapelle,sculpture,4,undirected
+brouch,mersch,6,undirected
+pieta,sculpture,14,undirected
+sculpture,vierge,8,undirected
+sculpture,ste anne,3,undirected
+hoffelt,sculpture,3,undirected
+autel,sculpture,3,undirected
+sculpture,vianden,4,undirected
+eglise,vichten,3,undirected
+pierre,steinsel,4,undirected
+kratzenberg,mm. wegener,10,undirected
+grund,kratzenberg,3,undirected
+grund,mm. wegener,3,undirected
+kratzenberg,pfaffenthal,4,undirected
+mm. wegener,pfaffenthal,4,undirected
+eglise,exter,5,undirected
+expos,national,4,undirected
+luxembourg,national,4,undirected
+boevange,clervaux,3,undirected
+boevange,eglise,3,undirected
+eglise,huile,3,undirected
+aquarelle,p.j. redoute,5,undirected
+passage,place guillaume,4,undirected
+passage,rue chimay,4,undirected
+place d'armes,sous l,3,undirected
+d. de,luxembourg,4,undirected
+j. damien,luxembourg,6,undirected
+a. rutten,j. damien,4,undirected
+a. rutten,luxembourg,4,undirected
+charlotte,golf,3,undirected
+charlotte,luxembourg,16,undirected
+golf,luxembourg,3,undirected
+felix,luxembourg,3,undirected
+vianden,vue generale,4,undirected
+debouchee,passage,3,undirected
+debouchee,rue chimay,3,undirected
+chapelle st. quirin,luxembourg,3,undirected
+echternach,ruines,3,undirected
+facade,grund,3,undirected
+hommes,procession,7,undirected
+gallo-rom,mersch,3,undirected
+corniche,maison de cassal,3,undirected
+grund,montee de la,3,undirected
+chapelle st. quirin,vierge a l'enfant,3,undirected
+pfaffenthal,viaduc,3,undirected
+avranches,grund,3,undirected
+glands,vue prise,5,undirected
+gasperich,panorama,3,undirected
+moselle,wasserbillig,6,undirected
+gouache,zens,4,undirected
+b. brincour,huile,5,undirected
+huile,paysage,7,undirected
+hartmann,huile,3,undirected
+b. brincour,gouache,5,undirected
+gouache,pastel,5,undirected
+huile,pierre,3,undirected
+gouache,paysage,3,undirected
+bourglinster,rene,3,undirected
+janssens,rene,6,undirected
+dessin,janssens,3,undirected
+dessin,mayrisch,3,undirected
+dessin,rene,3,undirected
+janssens,mayrisch,3,undirected
+mayrisch,rene,3,undirected
+papier,peinture,4,undirected
+septfontzines,simmern,3,undirected
+dahlem,will,3,undirected
+edm. goergen,huile,5,undirected
+e. ulbricht,erasm,3,undirected
+e. ulbricht,lithographie,3,undirected
+e. ulbricht,luxembourg,3,undirected
+erasm,luxembourg,3,undirected
+huile,marie-therese,3,undirected
+huile,jos. kutter,3,undirected
+bois,chapelle de,5,undirected
+chapelle de,girst,5,undirected
+bois,grentzingen,3,undirected
+chapelle,grentzingen,4,undirected
+autel,chateau,4,undirected
+autel,mersch,3,undirected
+autel,pierre,7,undirected
+maison,ruines du chateau,3,undirected
+bertrange,eglise,3,undirected
+denzelt,echternach,5,undirected
+hylograv,pidoll,4,undirected
+aquarelle,dessin,4,undirected
+jul. lefevre,luxembourg,8,undirected
+eglise,jul. lefevre,3,undirected
+diekirch,jul. lefevre,4,undirected
+b. brincour,fusain,6,undirected
+luxembourg,tribune,4,undirected
+hans,meid,4,undirected
+arcades,palais municipal,3,undirected
+arcades,place d'armes,3,undirected
+jacob,tour,4,undirected
+aviot,facade,3,undirected
+avioth,vierge,3,undirected
+eglise,marville,3,undirected
+bragance,luxembourg,6,undirected
+eglise,eschweiler,16,undirected
+eschweiler,exter,3,undirected
+eschweiler,vitrail,7,undirected
+eglise,vitrail,7,undirected
+eschweiler,g. mergenthaler,3,undirected
+huile,pays-bas,4,undirected
+christ,eglise,5,undirected
+chaire,chapelle st. quirin,3,undirected
+autel,chapelle st. quirin,5,undirected
+chapelle,montee de la,3,undirected
+chapelle,petrusse,3,undirected
+chapelle,vierges,4,undirected
+clervaux,cour,3,undirected
+clervaux,lannoy,4,undirected
+chateau,hollenfeltz,8,undirected
+assiette,luxembourg,3,undirected
+auberge,chateau,3,undirected
+auberge,hollenfeltz,3,undirected
+auberge,youth argosy,3,undirected
+chateau,youth argosy,3,undirected
+hollenfeltz,youth argosy,3,undirected
+mersch,st. joseph,3,undirected
+mersch,vierge,3,undirected
+st. joseph,vierge,4,undirected
+boulevard roosevelt,vue generale,3,undirected
+tour,treves,4,undirected
+ernest,pierre,3,undirected
+cimetiere,schoenberg,11,undirected
+cimetiere,junglinster,6,undirected
+cimetiere,saeul,6,undirected
+archives,eglise,3,undirected
+jacob,treves,4,undirected
+gerson,roger,3,undirected
+sodalite,vianden,3,undirected
+paul,vierge a l'enfant,5,undirected
+dessin,medernach,3,undirected
+ange,mondorf,3,undirected
+alzette,hamm,3,undirected
+alzette,pont enjambant l,3,undirected
+bonnevoie,hamm,3,undirected
+bonnevoie,pont enjambant l,3,undirected
+hamm,pont enjambant l,3,undirected
+cessange,cite hamilius,4,undirected
+cessange,pont a,5,undirected
+cite hamilius,pont a,4,undirected
+alzette,schleifmuhle,4,undirected
+nospelt,vente de poteries,6,undirected
+muller,nospelt,7,undirected
+atelier du potier,muller,3,undirected
+atelier du potier,nospelt,3,undirected
+facade,gargouille,5,undirected
+facade,tourelle,15,undirected
+facade,panneau,12,undirected
+facade,sculpture,5,undirected
+panneau,sculpture,3,undirected
+panneau,tourelle,6,undirected
+ii.sommet,kratzenberg,5,undirected
+ii.sommet,sculpture,5,undirected
+kratzenberg,sculpture,5,undirected
+fronton,st. nicolas,3,undirected
+diekirch,musee municipal,10,undirected
+mosaique,musee municipal,10,undirected
+brandenbourg,pierre,3,undirected
+portail rue n. dame facade,porte,3,undirected
+corniche,cour,10,undirected
+luxembourg,place de la gare,14,undirected
+administration,luxembourg,3,undirected
+gare,quartier de la,3,undirected
+luxembourg,quartier de la,3,undirected
+locomotive,luxembourg,3,undirected
+esch,gare,5,undirected
+judith,lucrece,6,undirected
+judith,samson,3,undirected
+lucrece,samson,3,undirected
+lazare,riche,3,undirected
+moise,sinai,3,undirected
+espagne,philippe iii,4,undirected
+mascaron,renaiss,3,undirected
+crucifixion,sacrifice d'abraham,3,undirected
+glatz,meyers,5,undirected
+esch,gure,3,undirected
+aspelt,eglise,9,undirected
+aspelt,facade,3,undirected
+eglise,oetrange,5,undirected
+eglise,remerschen,4,undirected
+eglise,schengen,6,undirected
+eglise,eltz,5,undirected
+eglise catherine de,niederwiltz,3,undirected
+eglise catherine de,wiltz,3,undirected
+koerich,pierre,4,undirected
+eglise,enscheringen,3,undirected
+eglise,marguerite d,3,undirected
+eltz,enscheringen,3,undirected
+eltz,marguerite d,3,undirected
+enscheringen,marguerite d,3,undirected
+francoise de bolant,orley,4,undirected
+hachiville,retable,3,undirected
+hachiville,retable nativite,3,undirected
+coin av. de la,gare,8,undirected
+coin av. de la,rue de bonnevore,5,undirected
+gare,rue de bonnevore,5,undirected
+rollingergrund,septfontaines,3,undirected
+bonnevoie,coin av. de la,3,undirected
+bonnevoie,gare,3,undirected
+bonnevoie,r. origer,3,undirected
+bonnevoie,rue de,3,undirected
+coin av. de la,r. origer,3,undirected
+coin av. de la,rue de,3,undirected
+gare,r. origer,3,undirected
+gare,rue de,3,undirected
+r. origer,rue de,3,undirected
+glatz,schaack,4,undirected
+meyers,schaack,5,undirected
+huile,jean jacoby,5,undirected
+cimetiere,niederwiltz,5,undirected
+cimetiere,vianden,3,undirected
+pamoison de la,vierge,4,undirected
+eglise,ospern,55,undirected
+chapelle,choeur,3,undirected
+nic. brucher,portrait,15,undirected
+grandrue,maison sinner,8,undirected
+finsterthal,route,5,undirected
+chapelle,woberg,4,undirected
+facade,haller,3,undirected
+autel,munshausen,3,undirected
+mondorf,parc,5,undirected
+sanatorium,vianden,3,undirected
+bragance,guillaume iv,5,undirected
+guillaume iv,luxembourg,5,undirected
+luxembourg,marie-anne,3,undirected
+gouache,r. koemptgen,3,undirected
+diekirch,luxembourg,17,undirected
+diekirch,marie-adelaide de luxembourg,17,undirected
+charlotte,poincare a thionville,4,undirected
+charlotte,president,4,undirected
+poincare a thionville,president,4,undirected
+elisabeth de luxembourg,marie-adelaide de luxembourg,3,undirected
+charlotte,g. duchesse,3,undirected
+h.r.h. prince,john of,3,undirected
+h.r.h. prince,luxembourg,3,undirected
+h.r.h. prince,march,3,undirected
+john of,luxembourg,3,undirected
+john of,march,3,undirected
+luxembourg,march,3,undirected
+lithographie,mons,3,undirected
+esch,minieres heintzeberg,4,undirected
+luxembourg,rue de la porte neuve: bourse,3,undirected
+pont,schengen,4,undirected
+cortege des vignerons,vigueronnes,3,undirected
+cour,mosaique,6,undirected
+cour,pierre,6,undirected
+cour,putscheid,6,undirected
+cour,tibesart,6,undirected
+mosaique,pierre,6,undirected
+mosaique,putscheid,6,undirected
+mosaique,tibesart,6,undirected
+pierre,putscheid,6,undirected
+pierre,tibesart,6,undirected
+putscheid,tibesart,6,undirected
+albatre,st. jerome,3,undirected
+memorial bally weber,rumelange,3,undirected
+grandrue,librairie,3,undirected
+grandrue,luxembourg,3,undirected
+grandrue,p. bruck,3,undirected
+grandrue,puits rouge,3,undirected
+librairie,luxembourg,3,undirected
+librairie,p. bruck,3,undirected
+librairie,puits rouge,3,undirected
+luxembourg,p. bruck,3,undirected
+luxembourg,puits rouge,3,undirected
+p. bruck,puits rouge,3,undirected
+beaufort,m. linckels,3,undirected
+plan de la,ville de luxembourg,5,undirected
+bilsdorf,eglise,10,undirected
+bilsdorf,st. hubert,3,undirected
+relief,rumelange,4,undirected
+casemates,eich,4,undirected
+casemates,luxembourg,4,undirected
+casemates,porte,4,undirected
+dalheim,objets prov,3,undirected
+huile,lampe,3,undirected
+altrier,mercure,3,undirected
+josy meyers,m. le directeur,4,undirected
+calvaire,vierge,3,undirected
+pierre,rham,10,undirected
+rham,sculptee,5,undirected
+dessin,portrait,3,undirected
+affiches,huss,3,undirected
+hotel de ville,wiltz,3,undirected
+chateau,schrassig,7,undirected
+eglise,kehlen,8,undirected
+gravure,kemmer,4,undirected
+huile,p. brandebourg,3,undirected
+basilique,crypte,8,undirected
+crypte,echternach,8,undirected
+echternach,hommes,3,undirected
+chateau,hollerifels,5,undirected
+staffelter,waldhaff,4,undirected
+niederanven,senningerberg,5,undirected
+kopstal,schonberg,4,undirected
+jardin,waldbredimus,4,undirected
+etage du donjon,pilier central,3,undirected
+eglise,vestiges de fresques,19,undirected
+ospern,vestiges de fresques,12,undirected
+eglise,pintsch,11,undirected
+holler,vestiges de fresques,6,undirected
+eglise,pilier,17,undirected
+pilier,saeul,17,undirected
+eglis,saeul,7,undirected
+parler,sculpture,3,undirected
+peter,sculpture,3,undirected
+eglise,voute,6,undirected
+eglise,jube,3,undirected
+holler,jube,3,undirected
+eglise,lieber,4,undirected
+nassau,vianden,5,undirected
+gouache,scenes du folklore,5,undirected
+eglise,weicherdange,4,undirected
+rosaire,vitrail,4,undirected
+pont,wallendorf,3,undirected
+inscr,mersch,3,undirected
+altrier,inscripl,3,undirected
+dalheim,inscr,8,undirected
+petange,prenzebierg,23,undirected
+pelange,prenzebierg,3,undirected
+fischbach,pierre,3,undirected
+dahlem,eglise,4,undirected
+dahlem,strassen,4,undirected
+eglise,strassen,4,undirected
+harrewijn,ville de luxembourg,4,undirected
+erasmy,plan de la ville,4,undirected
+place du puits rouge,plan de,3,undirected
+poterie,steinfort,5,undirected
+domschalz,ivoire,3,undirected
+domschalz,ste helene,3,undirected
+domschalz,treves,3,undirected
+ivoire,ste helene,3,undirected
+ivoire,treves,3,undirected
+ste helene,treves,3,undirected
+ardenner. ofen,chateau,3,undirected
+syre,syren,16,undirected
+echternach,rue du chemin,3,undirected
+eglise,troine,4,undirected
+corps,facade,4,undirected
+chapelle,niedermerzig,3,undirected
+chapileau,pierre,4,undirected
+inscription,paul,4,undirected
+monument funeraire,nassau,3,undirected
+monument funeraire,vianden,4,undirected
+luxembourg,p.e. de mansfeld,4,undirected
+contre-bas de,jacob,3,undirected
+contre-bas de,luxembourg,3,undirected
+contre-bas de,montee de treves,3,undirected
+contre-bas de,tour,3,undirected
+contre-bas de,treves,3,undirected
+jacob,montee de treves,3,undirected
+montee de treves,tour,3,undirected
+montee de treves,treves,3,undirected
+bartz,terre,3,undirected
+chapelle,niederanven,4,undirected
+hostert,niederanven,4,undirected
+erpelding,titelberg,3,undirected
+chateau,haye,3,undirected
+fels,pierre,3,undirected
+poterie,vase,3,undirected
+orley,pierre,3,undirected
+chapelle,meysembourg,4,undirected
+gravure,r. bertemes,3,undirected
+remparts,titelberg,3,undirected
+poterie,terre,3,undirected
+assiette,poterie,7,undirected
+fetschenhof,rham,13,undirected
+bastion,royal,6,undirected
+luxembourg,royal,6,undirected
+boulet,pierre,11,undirected
+felschenhof,luxembourg,14,undirected
+felschenhof,rham,14,undirected
+consolidation,eglise inter,7,undirected
+consolidation,saeul,7,undirected
+eglise inter,saeul,7,undirected
+fetschenhof,pierre-sculpt,10,undirected
+pierre-sculpt,rham,3,undirected
+eglise,sarrophages,3,undirected
+saeul,sarrophages,3,undirected
+eglise soubassement,saeul,3,undirected
+mett hoffmann,portrait,3,undirected
+portrait,van uytwank,3,undirected
+consolatrix,peinture,3,undirected
+bois,consolatrix,3,undirected
+facade,saeul,6,undirected
+eglise par,saeul,4,undirected
+choeur,sept,3,undirected
+eglise,sept,3,undirected
+chapelle,ste marie,3,undirected
+hollenfels,porte d'entree,3,undirected
+ellange,g. kayser,6,undirected
+monnaic,pottina,3,undirected
+avioth,portail sud,7,undirected
+avioth,portail,6,undirected
+bastogne,eglise,16,undirected
+bastogne,pierre,16,undirected
+bastogne,voute,4,undirected
+pierre,voute,4,undirected
+basil,echternach,4,undirected
+dr. neyen,echternach,7,undirected
+dr. neyen,st. willibrord,3,undirected
+hoffelt,st. christophe,3,undirected
+hollenfels,st. valerien,3,undirected
+hollenfels,ste cecile,3,undirected
+st. valerien,ste cecile,3,undirected
+eglise,holzem,5,undirected
+laux,nayl,5,undirected
+egl. st. nicolas,marville,4,undirected
+nachtmanderscheid,vierge a l'enfant,4,undirected
+christ,strassen,3,undirected
+bock,chateau,17,undirected
+bock,face ville,17,undirected
+chateau,face ville,17,undirected
+face ville,luxembourg,17,undirected
+pierre,stele,4,undirected
+dessin,j. zimmer,3,undirected
+basireux,longwy,3,undirected
+eglise,eifel,3,undirected
+consolatrix,luxembourg,4,undirected
+eglise,hoffelt,3,undirected
+luxembourg,"vierge, enfant",4,undirected
+dr. neyen,willibrord,4,undirected
+egl.: pierres tomb,junglinster,3,undirected
+larochette,st. etienne,5,undirected
+merscheid,nachtmanderscheid,3,undirected
+eglise,winseler,4,undirected
+b. brincour,b. id,3,undirected
+fusain,van uytwanck,3,undirected
+fusain,p. kellen,3,undirected
+aquarelle,sosth,7,undirected
+sosth,weis,7,undirected
+maison,settegast,3,undirected
