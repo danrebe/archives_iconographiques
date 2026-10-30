@@ -1,3 +1,29 @@
+"""
+===============================================================================
+SKRIPT ZUR NAMED ENTITY RECOGNITION - HYBRID-ANSATZ AUF GESAMTDATENSATZ 
+================================================================================
+KONTEXT:    Code zugehörig zur Masterarbeit "Das inventarisierte Gedächtnis: Ein Digital-Humanities-Workflow zur automatisierten Erschließung musealer Metadaten am Beispiel des „Catalogue des Photographies“ (1940–1966)" (Digital Humanities, Universität Trier)
+AUTORIN:    Rebecca Daniel 
+
+
+BESCHREIBUNG:
+Dieses Skript führt die Named Entity Recognition (NER) auf den Gesamtdatensatz durch. Die NER-Pipeline besteht aus zwei Komponenten: 1) Via EntityRuler vorgeschalteter Thesaurus mit GeoNames und Material&Technik 2) Mit Goldstandard fine-getuntes Modell 
+
+
+SYSTEMVORAUSSETZUNGEN & DATEIEN
+- Python 3.x 
+- Installation von pandas (https://pypi.org/project/pandas/, pip install pandas)
+- Installation von spacy (https://pypi.org/project/spacy/, pip install spacy) und französischem Sprachmodell "fr_core_news_sm"
+- weitere Bibliotheken standardmäßig in Python enthalten
+- Eingabedatei (INPUT_JSONL_PATH; im selben Verzeichnis)
+- fine-tune Modell-Ordner (MODEL_PATH, im selben Verzeichnis)
+- Thesaurus/Pattern-Datei (PATTERNS_FILE, im selben Verzeichnis)
+- Generierte Datei: OUTPUT_CSV_HYBRID_PATH
+
+
+"""
+
+
 import os
 import srsly
 import spacy
@@ -8,9 +34,9 @@ import pandas as pd
 # ==========================================
 INPUT_JSONL_PATH = "iconographiques_fr.jsonl"
 MODEL_PATH = "./output_model_v1/model-best"
-PATTERNS_FILE = "geonames_gazetteer.jsonl"          
+PATTERNS_FILE = "thesaurus_MAT_LOC.jsonl"          
 
-OUTPUT_CSV_HYBRID_PATH = "extrahierte_entitaeten_hybrid_geo.csv"
+OUTPUT_CSV_HYBRID_PATH = "extrahierte_entitaeten_hybrid_geo_mat.csv"
 
 if not os.path.exists(MODEL_PATH):
     raise FileNotFoundError(f"FEHLER: Modell unter '{MODEL_PATH}' nicht gefunden!")
@@ -51,8 +77,6 @@ for item in records:
             "text": text,
             "imgName": meta.get("imgName", ""),
             "negatifPositifNo": meta.get("negatifPositifNo", ""),
-            "auteur": meta.get("auteur", ""),
-            "date": meta.get("date", ""),
             "comment": meta.get("comment", "")
         })
 
@@ -76,8 +100,6 @@ for doc_meta, doc in zip(documents, nlp_hybrid.pipe(texts_to_process, batch_size
                 "Text": doc.text,
                 "Bildname": doc_meta["imgName"],
                 "NegativPositiv_Nr": doc_meta["negatifPositifNo"],
-                "Autor": doc_meta["auteur"],
-                "Jahr": doc_meta["date"],
                 "Kommentar": doc_meta["comment"]
             })
 
