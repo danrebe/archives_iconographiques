@@ -72,50 +72,57 @@ Versionsbeschreibungen und Systemvoraussetzungen finden sich jeweils innerhalb d
                 933.json
 ```
 
-## Datensatz "Catalogue des Photographies" 
+## Datensatz „Catalogue des Photographies“
 
-Erstellerin:        Daniel, Rebecca
-Erstellungsdatum:   21.08.2026
-Dateiname:          data_catalogue_des_photographies_redacted.csv
+* **Erstellerin:** Daniel, Rebecca
+* **Erstellungsdatum:** 21.08.2026
+* **Dateiname:** `data_catalogue_des_photographies_redacted.csv`
 
-***
+---
+
 ### Allgemeine Information
-Diese Daten sind eine reduzierte Version der transkribierten Daten des Catalogue des Photographies, dem Inventarbuch des fotografischen Archives des MNAHA von 1940 bis 1966. Die Daten wurden im laufe eines Praktikums und einer anschließenden Masterarbeit mit dem Titel ""Das inventarisierte Gedächtnis: Ein Digital-Humanities-Workflow zur automatisierten Erschließung musealer Metadaten am Beispiel des „Catalogue des Photographies“ (1940–1966)" erstellt.
+
+Diese Daten sind eine reduzierte Version der transkribierten Daten des *Catalogue des Photographies*, dem Inventarbuch des fotografischen Archives des MNAHA von 1940 bis 1966. Die Daten wurden im Laufe eines Praktikums und einer anschließenden Masterarbeit mit dem Titel *„Das inventarisierte Gedächtnis: Ein Digital-Humanities-Workflow zur automatisierten Erschließung musealer Metadaten am Beispiel des ‚Catalogue des Photographies‘ (1940–1966)“* erstellt.
 
 Es handelt sich um eine vorbereitend bereinigte Version der mit Transkribus erstellten Transkription der Daten, die bereits manuell mit OpenRefine angepasst wurde. Hierbei wurden wiederkehrende HTR-Fehler bereinigt. Das Inventar wurde in seiner Spaltenanzahl reduziert, um Persönlichkeitsrechte zu wahren.
 
-### Codebook für das Datenset "Catalogue des Photographies"
-| # | Spaltenname | Non-Null | Datentyp | Beschreibung                                         |
-------------------------------------------------------------------------------------
-| 0 | "imgName"   | 25064 | String   | Dateiname der Bilddatei                                 |
-| 1 | "negatif"   | 8667  | String   | Negativ-Fotonummer                                      |
-| 2 | "positif"   | 24238 | String   | Positiv-Fotonummer                                      |
-| 3 | "sujet"     | 20555 | String   | Beschreibung des Bildinhalts                            |
-| 4 | "titre"     | 14146 | String   | ursprünglich aus sujet-Spalte extrahierte Überschriften |
+### Codebook für das Datenset „Catalogue des Photographies“
 
-RangeIndex: 25099 entries, 0 to 25098
+| # | Spaltenname | Non-Null | Datentyp | Beschreibung |
+| :--- | :--- | :---: | :--- | :--- |
+| 0 | `"imgName"` | 25064 | String | Dateiname der Bilddatei |
+| 1 | `"negatif"` | 8667 | String | Negativ-Fotonummer |
+| 2 | `"positif"` | 24238 | String | Positiv-Fotonummer |
+| 3 | `"sujet"` | 20555 | String | Beschreibung des Bildinhalts |
+| 4 | `"titre"` | 14146 | String | ursprünglich aus `sujet`-Spalte extrahierte Überschriften |
+
+*Umfang:* 25.099 Einträge (Index `0` bis `25098`).
 
 ## Hinweise zu den Evaluationsdaten (`metrics_data/`)
-Es handelt sich hierbei um zehn randomisiert gewählte Seiten des Inventars für die eine manuelle Groundtruth (GT) erstellt worden ist. 
 
-### CSVs 
-Werden benötigt für die Berechnung von Precision, Recall und F1-Score. Skript und Dateien sollten bei Nutzung im gleichen Verzeichnis liegen. 
+Es handelt sich hierbei um zehn randomisiert gewählte Seiten des Inventars, für die eine manuelle Ground Truth (GT) erstellt worden ist.
+
+### CSVs
+
+Werden benötigt für die Berechnung von Precision, Recall und F1-Score. Skript und Dateien sollten bei Nutzung im gleichen Verzeichnis liegen.
 
 * **`roh` (`[ID]_roh.csv`)**: Unbereinigte Transkription.
 * **`gt` (`[ID]_gt.csv`, `raw_gt/`, `pp_gt/`)**: Ground Truth (Referenzdaten zur Bewertung der Ergebnisse).
-* **`cleaned` (`[ID]-cleaned.csv`)**: Nachbearbeitete Version in der falsch erkannte Ditto-Zeichen überarbeitet wurden.
+* **`cleaned` (`[ID]-cleaned.csv`)**: Nachbearbeitete Version, in der falsch erkannte Ditto-Zeichen überarbeitet wurden.
 
 ### JSONs
-Werden benötigt für die Berechnung von WER und CER. Skript und Dateien sollten bei Nutzung im gleichen Verzeichnis liegen.
-Aufbau der Dateien: 
 
-```text
+Werden benötigt für die Berechnung von WER und CER. Skript und Dateien sollten bei Nutzung im gleichen Verzeichnis liegen.
+
+Aufbau der Dateien:
+
+```json
 {
     "page_id": "ID der Inventarsseite",
-    "column_names": {   
+    "column_names": {
         "ocr": [],
         "ground_truth": []
-    }
+    },
     "cells": [
         {
             "cell_id": "R0C0",
@@ -126,8 +133,7 @@ Aufbau der Dateien:
         }
     ]
 }
-
 ```
+
 * **Ordner `raw_gt`**: Die einzelnen Dateien enthalten Rohdaten und GT. 
 * **Ordner `pp_gt`**: Die einzelnen Dateien enthalten GT sowie post-processed HTR, bei der die falsch erkannten Dittos überarbeitet wurden.
-
