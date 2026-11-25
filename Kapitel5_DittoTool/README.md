@@ -18,16 +18,9 @@ Versionsbeschreibungen und Systemvoraussetzungen finden sich jeweils innerhalb d
 |       ditto_tool_V5_3.py
 |       ditto_tool_V5_4.py
 |       ditto_tool_V5_5.py
-|
-+---metrics_code
-|       calculate_cer_wer.py
-|       calculate_f1_precision_recall_global.py
-|
-\---metrics_data
-    +---csvs
-    |       [ID]_roh.csv, [ID]_gt.csv, [ID]-cleaned.csv
-    |
-    \---jsons
-        +---pp_gt/
-        |
-        \---raw_gt/
+
+```
+
+## Hinweise zu den Ditto-Tool-Versionen
+Für die Nutzung sollte jeweils der Datensatz "data_catalogue_des_photographies_redacted.csv" (Ordner: Kapitel4_Transkiption) im gleichen Verzeichnis wie das jeweilige Skript liegen.
+
