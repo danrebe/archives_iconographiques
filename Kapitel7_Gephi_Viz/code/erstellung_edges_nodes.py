@@ -1,8 +1,27 @@
+"""
+===============================================================================
+SKRIPT ZUR ERSTELLUNG DER NETZWERKDATEN (NODES & EDGES) FÜR GEPHI
+===============================================================================
+KONTEXT:    Code zugehörig zur Masterarbeit "Das inventarisierte Gedächtnis: Ein Digital-Humanities-Workflow zur automatisierten Erschließung musealer Metadaten am Beispiel des „Catalogue des Photographies“ (1940–1966)" (Digital Humanities, Universität Trier)
+AUTORIN:    Rebecca Daniel
+
+BESCHREIBUNG:
+Dieses Skript berechnet aus den bereinigten NER-Ergebnissen (`ner_ergebnisse_CLEANED_2410.csv`) die Knoten- und Kantentabellen für die Netzwerkanalyse in Gephi. Dabei werden Entitäten der Kategorien `ORG` und `MISC` ausgeschlossen, die Gesamthäufigkeit
+je normalisierter Entität (`Entität_Normalized`) als Knotenattribut berechnet und ungerichtete Kookurrenz-Kanten (`Type = indirected`) innerhalb derselben `Dokument_ID` ab einem Mindestgewicht von 3 (`weight >= 3`) exportiert.
+
+SYSTEMVORAUSSETZUNGEN & DATEIEN:
+- Python 3.x
+- Installation von pandas (https://pypi.org/project/pandas/, pip install pandas)
+- Standardbibliotheken: itertools (in Python enthalten)
+- Eingabedatei: cleaning\ner_ergebnisse_CLEANED_2410.csv (relativ zum Arbeitsverzeichnis)
+- Generierte Dateien: gephi_nodes_w3.csv, gephi_edges_w3.csv
+"""
+
 import pandas as pd
 from itertools import combinations
 
 # 1. Daten einladen
-INPUT_CSV = r"cleaning\ner_ergebnisse_CLEANED_2410.csv"
+INPUT_CSV = r"cleaning\ner_ergebnisse_CLEANED.csv"
 df = pd.read_csv(INPUT_CSV, encoding="utf-8")
 
 # Label MISC & ORG werden ignoriert

@@ -1,3 +1,22 @@
+"""
+===============================================================================
+SKRIPT ZUM WEITERTRAINIEREN DES NER-MODELLS (FINE-TUNING V2)
+===============================================================================
+KONTEXT:    Code zugehörig zur Masterarbeit "Das inventarisierte Gedächtnis: Ein Digital-Humanities-Workflow zur automatisierten Erschließung musealer Metadaten am Beispiel des „Catalogue des Photographies“ (1940–1966)" (Digital Humanities, Universität Trier)
+AUTORIN:    Rebecca Daniel
+
+BESCHREIBUNG:
+Dieses Skript setzt das Training eines bestehenden spaCy-NER-Modells fort (`./output_model_v1/model-best`) und trainiert es über 10 Epochen auf den kombinierten Trainingsdaten (`train_combined.spacy`) weiter. Das Ergebnis wird unter `./output_model_v2` gespeichert.
+
+SYSTEMVORAUSSETZUNGEN & DATEIEN:
+- Python 3.x
+- Installation von spacy (https://pypi.org/project/spacy/, pip install spacy)
+- Standardbibliotheken: random (in Python enthalten)
+- Eingabemodell: ./output_model_v1/model-best
+- Trainingsdatensatz: train_combined.spacy (im Arbeitsverzeichnis)
+- Generiertes Modell: ./output_model_v2
+"""
+
 import spacy
 from spacy.training import Example
 from spacy.tokens import DocBin
