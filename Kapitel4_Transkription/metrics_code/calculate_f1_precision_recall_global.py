@@ -29,7 +29,7 @@ POST_SEP = ","                 # Trennzeichen Post-Processed (Cleaned)
 
 
 def csv_to_text(file_path, sep=","):
-    ''' Liest eine CSV-Datei ein unf fügt alle Zellen in einen Gesamttext zusammen '''
+    """ Liest eine CSV-Datei ein und fügt alle Zellen in einen Gesamttext zusammen """
     df = pd.read_csv(
         file_path, sep=sep, skiprows=1, header=None, keep_default_na=False
     )
