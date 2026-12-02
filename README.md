@@ -91,7 +91,7 @@ Die Skripte wurden unter **Python 3.x** entwickelt. Genaue Hinweise zu benötigt
 Zentrale verwendete Python-Bibliotheken:
 * `pandas` (Datenverarbeitung und CSV/JSONL-Handling)
 * `spacy` inkl. französischem Sprachmodell `fr_core_news_sm` (NER-Training und Inferenz)
-* Standardbibliotheken wie `random`, `itertools`, `json`, `re`, `csv` *(ggf. an tatsächlich genutzte Bibliotheken anpassen)*
+* Standardbibliotheken wie `random`, `itertools`, `json`, `re`, `csv`
 
 Externe Werkzeuge:
 * **Transkribus** & **OpenRefine** (Transkription und initiale Datenbereinigung)
