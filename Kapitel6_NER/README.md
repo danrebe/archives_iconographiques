@@ -7,11 +7,12 @@ Versionsbeschreibungen und Systemvoraussetzungen finden sich jeweils innerhalb d
 
 ```text
 +---cleaning
-|       bereinigung_ner.py
-|       ner_ergebnisse_CLEANED.csv
+|       cleaning_ner.py
+|       ner_results_CLEANED.csv
 |
 +---code
 |       ner_gesamtdaten_hybrid.py
+|       vergleich_libraries.ipynb
 |       vergleich_NER_pipelines.ipynb
 |       weitertrainieren_erstesModell.py
 |       zusammenführung_trainingssets.py
@@ -19,6 +20,7 @@ Versionsbeschreibungen und Systemvoraussetzungen finden sich jeweils innerhalb d
 +---data
 |   +---input
 |   |       iconographiques_fr.jsonl
+|   |       test_datei_entity_bearbeitung.jsonl
 |   |
 |   \---output
 |           extrahierte_entitaeten_hybrid_geo_mat.csv
@@ -127,12 +129,18 @@ Versionsbeschreibungen und Systemvoraussetzungen finden sich jeweils innerhalb d
 
 ### `code/`
 * **`weitertrainieren_erstesModell.py`**: Setzt das Training ausgehend vom ersten Modellstand fort.
-* **`vergleich_NER_pipelines.ipynb`**: Vergleicht verschiedene NER-Pipelines bzw. -Ansätze.
+* **`vergleich_libraries.ipynb`**: Vergleich der NER-Libraries spaCy, stanza, flair.
+* **`vergleich_NER_pipelines.ipynb`**: Vergleicht die verschiedenen spaCy NER-Pipelines.
 * **`ner_gesamtdaten_hybrid.py`**: Führt die hybride NER-Extraktion auf dem Gesamtdatensatz aus.
 
 ### `data/`
 * **`input/iconographiques_fr.jsonl`**: Eingabedatensatz für die NER-Verarbeitung.
+* **`input/test_datei_entity_bearbeitung.jsonl`**: Beispieldatensatz zur Testung der Funkionalität des Entitäten-Bearbeitungsskripts `entity_bearbeitung.ipynb` mit dem der Goldstandard erstellt worden ist. 
 * **`output/extrahierte_entitaeten_hybrid_geo_mat.csv`**: Ausgabe der hybriden Extraktion mit Entitäten (basierend auf dem `thesaurus_MAT_LOC.jsonl` und dem Modell V1).
+
+### `cleaning/`
+* **`cleaning_ner.py`**: Bereinigt und normalisiert die extrahierten NER-Ergebnisse.
+* **`ner_ergebnisse_CLEANED.csv`**: Bereinigte Ergebnistabelle nach der Nachbearbeitung.
 
 #### Aufbau der Eingabedatei `iconographiques_fr.jsonl`
 
@@ -168,18 +176,15 @@ Die Datei liegt im **JSONL-Format** (JSON Lines) vor, d. h. jede Zeile entsprich
 | 0 | `Dokument_ID` | String | Eindeutige ID des untersuchten Eintrags/Dokuments (z. B. `doc_00005`) |
 | 1 | `Gefundene_Entität` | String | Extrahierte Entitätszeichenkette aus dem hybriden NER-Lauf (z. B. `Épone`, `Dalheim`, `pierre`) |
 | 2 | `Label` | String | Zugewiesene Entitätskategorie (z. B. `ARCH`, `LOC`, `MAT`) |
-| 3 | `Start_Char` | Integer | Start-Zeichenposition der Entität im Ausgangstext (z. B. `0`, `11`) |
-| 4 | `End_Char` | Integer | End-Zeichenposition der Entität im Ausgangstext (z. B. `5`, `7`, `17`, `6`) |
+| 3 | `Start_Char` | Integer | Start-Zeichenposition der Entität im Ausgangstext (z. B. `0`) |
+| 4 | `End_Char` | Integer | End-Zeichenposition der Entität im Ausgangstext (z. B. `6`) |
 | 5 | `Text` | String | Vollständiger analysierter Textabschnitt (z. B. `Épone (E4273) et. E 4258`) |
 | 6 | `Bildname` | String | Zugehöriger Dateiname der Inventar-/Bildseite (z. B. `LU-MNHA-IN-08-01_002.jpg`) |
 | 7 | `NegativPositiv_Nr` | String | Kombinierte Negativ- und Positivnummer (z. B. `neg000000-pos000005`) |
 | 8 | `Kommentar` | String | Zusätzlicher Kommentar oder Hinweis aus dem Datensatz (z. B. `;Lapidaire romain :`) |
 
-### `cleaning/`
-* **`bereinigung_ner.py`**: Bereinigt und normalisiert die extrahierten NER-Ergebnisse.
-* **`ner_ergebnisse_CLEANED.csv`**: Bereinigte Ergebnistabelle nach der Nachbearbeitung.
 
-#### Codebook für `ner_ergebnisse_CLEANED.csv`
+#### Codebook für `ner_results_CLEANED.csv`
 Die Spalte `Kommentar` wurde entfernt, da sie innerhalb der weiteren Untersuchung keine Rolle spielt.
 
 | # | Spaltenname | Datentyp | Beschreibung & Beispiel |
@@ -188,7 +193,7 @@ Die Spalte `Kommentar` wurde entfernt, da sie innerhalb der weiteren Untersuchun
 | 1 | `Gefundene_Entität` | String | Roh extrahierte Entitätszeichenkette aus dem NER-Lauf (z. B. `Épone`, `Dalheim`) |
 | 2 | `Label` | String | Zugewiesene Entitätskategorie / Label (z. B. `ICO`, `LOC`) |
 | 3 | `Start_Char` | Integer | Start-Zeichenposition der Entität im Ausgangstext (z. B. `0`) |
-| 4 | `End_Char` | Integer | End-Zeichenposition der Entität im Ausgangstext (z. B. `5`, `7`) |
+| 4 | `End_Char` | Integer | End-Zeichenposition der Entität im Ausgangstext (z. B. `7`) |
 | 5 | `Text` | String | Vollständiger analysierter Textabschnitt (z. B. `Épone (E4273) et. E 4258`) |
 | 6 | `Bildname` | String | Zugehöriger Dateiname der Inventar-/Bildseite (z. B. `LU-MNHA-IN-08-01_002.jpg`) |
 | 7 | `NegativPositiv_Nr` | String | Kombinierte Negativ- und Positivnummer (z. B. `neg000000-pos000005`) |

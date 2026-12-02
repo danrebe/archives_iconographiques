@@ -25,7 +25,7 @@ import unicodedata
 
 # 1. Dateipfade definieren
 INPUT_CSV = r"extrahierte_entitaeten_hybrid_geo_mat.csv"
-OUTPUT_CSV = r"ner_ergebnisse_CLEANED.csv"
+OUTPUT_CSV = r"ner_results_CLEANED.csv"
 
 df = pd.read_csv(INPUT_CSV, encoding="utf-8")
 print(f"Ursprüngliche Zeilenanzahl: {len(df)}")
