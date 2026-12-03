@@ -22,5 +22,5 @@ Versionsbeschreibungen und Systemvoraussetzungen finden sich jeweils innerhalb d
 ```
 
 ## Hinweise zu den Ditto-Tool-Versionen
-Für die Nutzung sollte jeweils der Datensatz "data_catalogue_des_photographies_redacted.csv" (Ordner: Kapitel4_Transkiption) im gleichen Verzeichnis wie das jeweilige Skript liegen.
+Für die Nutzung sollte jeweils der Datensatz "data_catalogue_des_photographies_redacted.csv" (chapter_4_HTR/data_catalogue_des_photographies_redacted.csv) im gleichen Verzeichnis wie das jeweilige Skript liegen.
 

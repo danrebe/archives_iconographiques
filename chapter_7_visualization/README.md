@@ -9,7 +9,7 @@ Versionsbeschreibungen und Systemvoraussetzungen finden sich jeweils innerhalb d
 |   README.md
 |
 +---code
-|       erstellung_edges_nodes.py
+|       create_edges_nodes.py
 |
 +---data
 |       gephi_edges_w3.csv
@@ -18,13 +18,14 @@ Versionsbeschreibungen und Systemvoraussetzungen finden sich jeweils innerhalb d
 |
 \---visualization
     +---gephi
-    |       egoNetzwerk_peinture.svg
-    |       Kernnetzwerk.graphml
-    |       Kernnetzwerk.svg
+    |       ego_network_peinture.svg
+    |       network_archives_iconographiques.graphml
+    |       network_archives_iconographiques.svg
     |
     \---kepler
-            Map_alleOrte.png
-            Map_cluster.png
+            map_all_places.png
+            map_cluster_places.png
+            
 ```
 
 ## Hinweise zu den Ordnern
@@ -38,5 +39,5 @@ Versionsbeschreibungen und Systemvoraussetzungen finden sich jeweils innerhalb d
 * **`LOC_latLong.csv`**: Semikolongetrennte Geodatentabelle für die Kartenvisualisierung in Kepler.gl mit den Spalten `ner_geo.Gefundene_Entität` (erkannte Ortsbezeichnung), `latitude` (Breitengrad), `longitude` (Längengrad) und `ner_geo.Dokument_ID` (zugehörige Dokument-ID, z. B. `Dalheim;49.54083;6.25972;doc_00006`).
 
 ### `visualization/`
-* **`gephi/`**: Netzwerkdatei (`Kernnetzwerk.graphml`) sowie exportierte Vektorgrafiken (`Kernnetzwerk.svg`, `egoNetzwerk_peinture.svg`) aus Gephi.
-* **`kepler/`**: Exportierte Kartenansichten aus Kepler.gl (`Map_alleOrte.png`, `Map_cluster.png`).
+* **`gephi/`**: Netzwerkdatei (`network_archives_iconographiques.graphml`) sowie exportierte Vektorgrafiken (`network_archives_iconographiques.svg`, `ego_network_peinture.svg`) aus Gephi.
+* **`kepler/`**: Exportierte Kartenansichten aus Kepler.gl (`map_all_places.png`, `map_cluster_places.png`).

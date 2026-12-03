@@ -34,26 +34,24 @@ archives_iconographiques/
 ├── .gitignore
 ├── LICENSE
 ├── README.md
-├── Kapitel4_Transkription/
+├── chapter_4_transcription/
 │   ├── README.md
 │   ├── data_catalogue_des_photographies_redacted.csv
 │   ├── metrics_code/
 │   └── metrics_data/
-├── Kapitel5_DittoTool/
+├── chapter_5_ditto-tool/
 │   ├── README.md
 │   ├── ditto-tools/
-│   ├── metrics_code/
-│   └── metrics_data/
-├── Kapitel6_NER/
+├── chapter_6_ner/
 │   ├── README.md
 │   ├── cleaning/
 │   ├── code/
 │   ├── data/
-│   ├── goldstandard/
+│   ├── gold_standard/
 │   ├── models/
 │   ├── thesauri/
 │   └── train_test/
-└── Kapitel7_Gephi_Viz/
+└── chapter_7_visualization/
     ├── README.md
     ├── code/
     ├── data/

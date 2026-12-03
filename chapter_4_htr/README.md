@@ -17,34 +17,34 @@ Versionsbeschreibungen und Systemvoraussetzungen finden sich jeweils innerhalb d
     +---csvs
     |       027-cleaned.csv
     |       027_gt.csv
-    |       027_roh.csv
+    |       027_raw.csv
     |       182-cleaned.csv
     |       182_gt.csv
-    |       182_roh.csv
+    |       182_raw.csv
     |       360-cleaned.csv
     |       360_gt.csv
-    |       360_roh.csv
+    |       360_raw.csv
     |       451-cleaned.csv
     |       451_gt.csv
-    |       451_roh.csv
+    |       451_raw.csv
     |       574-cleaned.csv
     |       574_gt.csv
-    |       574_roh.csv
+    |       574_raw.csv
     |       611-cleaned.csv
     |       611_gt.csv
-    |       611_roh.csv
+    |       611_raw.csv
     |       735-cleaned.csv
     |       735_gt.csv
-    |       735_roh.csv
+    |       735_raw.csv
     |       906-cleaned.csv
     |       906_gt.csv
-    |       906_roh.csv
+    |       906_raw.csv
     |       910-cleaned.csv
     |       910_gt.csv
-    |       910_roh.csv
+    |       910_raw.csv
     |       933-cleaned.csv
     |       933_gt.csv
-    |       933_roh.csv
+    |       933_raw.csv
     |
     \---jsons
         +---pp_gt
@@ -106,7 +106,7 @@ Es handelt sich hierbei um zehn randomisiert gewählte Seiten des Inventars, fü
 
 Werden benötigt für die Berechnung von Precision, Recall und F1-Score. Skript und Dateien sollten bei Nutzung im gleichen Verzeichnis liegen.
 
-* **`roh` (`[ID]_roh.csv`)**: Unbereinigte Transkription.
+* **`raw` (`[ID]_raw.csv`)**: Unbereinigte Transkription.
 * **`gt` (`[ID]_gt.csv`, `raw_gt/`, `pp_gt/`)**: Ground Truth (Referenzdaten zur Bewertung der Ergebnisse).
 * **`cleaned` (`[ID]-cleaned.csv`)**: Nachbearbeitete Version, in der falsch erkannte Ditto-Zeichen überarbeitet wurden.
 

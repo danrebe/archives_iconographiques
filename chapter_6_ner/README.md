@@ -8,27 +8,29 @@ Versionsbeschreibungen und Systemvoraussetzungen finden sich jeweils innerhalb d
 ```text
 +---cleaning
 |       cleaning_ner.py
-|       ner_results_CLEANED.csv
+|       ner_results_cleaned.csv
 |
 +---code
-|       ner_gesamtdaten_hybrid.py
-|       vergleich_libraries.ipynb
-|       vergleich_NER_pipelines.ipynb
+|       apply_hybrid_ner_pipeline.py
+|       compare_ner_libraries.ipynb
+|       compare_spacy_pipelines.ipynb
 |       weitertrainieren_erstesModell.py
 |       zusammenführung_trainingssets.py
 |
 +---data
 |   +---input
 |   |       iconographiques_fr.jsonl
-|   |       test_datei_entity_bearbeitung.jsonl
 |   |
 |   \---output
-|           extrahierte_entitaeten_hybrid_geo_mat.csv
+|           extracted_entities_hybrid_geo_mat.csv
 |
 +---goldstandard
-|       entity_bearbeitung.ipynb
-|       goldstandard.spacy
-|       gold_standard.jsonl
+|   |   gold_standard.jsonl
+|   |   gold_standard.spacy
+|   |
+|   \---create_goldstandard
+|           ner_gold_standard_annotation.ipynb
+|           test_ner_gold_standard_tool.jsonl
 |
 +---models
 |   +---output_model_v1
@@ -112,7 +114,8 @@ Versionsbeschreibungen und Systemvoraussetzungen finden sich jeweils innerhalb d
 
 ### `goldstandard/`
 * **`gold_standard.jsonl`** & **`goldstandard.spacy`**: Annotierte Referenzdaten (Goldstandard) im JSONL- und spaCy-Binärformat.
-* **`entity_bearbeitung.ipynb`**: Notebook zur Erstellung des Goldstandards. Hierbei wurde als Basis eine erste NER durch spaCy mit dem kleinen französischen Standard-Modells genutzt.
+* **`create_gold_standard/ner_gold_standard_annotation.ipynb`**: Notebook zur Erstellung des Goldstandards. Hierbei wurde als Basis eine erste NER durch spaCy mit dem kleinen französischen Standard-Modells genutzt.
+* **`create_gold_standard/test_ner_gold_standard_tool.jsonl`**: Beispieldatensatz zur Testung der Funkionalität des Entitäten-Bearbeitungsskripts `ner_gold_standard_annotation.ipynb` mit dem der Goldstandard erstellt worden ist. 
 
 ### `train_test/`
 * **`train_gold.spacy`** & **`test_gold.spacy`**: Trainings- und Testdatensätze auf Basis des Goldstandards.
@@ -120,27 +123,26 @@ Versionsbeschreibungen und Systemvoraussetzungen finden sich jeweils innerhalb d
 
 ### `thesauri/`
 * **`geonames_gazetteer.jsonl`**: GeoNames-Gazetteer (heruntergeladen von https://download.geonames.org/export/dump/ am 06.06.2026)
-* **`thesaurus_MAT_LOC.jsonl`**: Domänenspezifischer Thesaurus für Materialien (`MAT`) und Orte (`LOC`). Basieren auf dem GeoNames-Gazetteer und dem Joconde Material-und-Technik-Thesaurus (bereitgestellt durch das MNAHA).
-* **`thesauri_combined_patterns.jsonl`**: Domänenspezifischer Thesaurus für Materialien (`MAT`), Orte (`LOC`) und Ikonografie (`ICO`). Testung von Pattern-Regeln für den regelbasierten/hybriden Abgleich.
+* **`thesaurus_MAT_LOC.jsonl`**: Domänenspezifischer Thesaurus für Materialien (`MAT`) und Orte (`LOC`). Basieren auf dem GeoNames-Gazetteer und dem Joconde Material-und-Technik-Thesaurus (bereitgestellt durch das MNAHA). `MAT` mit Pattern-Regeln, `LOC` mit alternativen Schreibweisen (aus dem GeoNames-Gazetteer).
+* **`thesauri_combined_patterns.jsonl`**: Domänenspezifischer Thesaurus für Materialien (`MAT`), Orte (`LOC`) und Ikonografie (`ICO`). Testung von Pattern-Regeln für den regelbasierten/hybriden Abgleich. Dieser Thesaurus wurde letztlich nicht genutzt, da die Erkennungsleistung der Ikonografie-Entität zu schlecht war. 
 
 ### `models/`
 * **`output_model_v1/`**: Erster Modellstand mit den Unterordnern `model-best/` und `model-last/` (inkl. `ner/`, `tok2vec/`, `vocab/` und `config.cfg`).
 * **`output_model_v2/`**: Zweiter Modellstand, das auf dem ersten Modell basiert und mit weiteren Trainingsdaten weiter trainiert wurde (die Leistung des Modells verschlechterte sich, weshalb es nicht zum Einsatz kam). 
 
 ### `code/`
-* **`weitertrainieren_erstesModell.py`**: Setzt das Training ausgehend vom ersten Modellstand fort.
-* **`vergleich_libraries.ipynb`**: Vergleich der NER-Libraries spaCy, stanza, flair.
-* **`vergleich_NER_pipelines.ipynb`**: Vergleicht die verschiedenen spaCy NER-Pipelines.
-* **`ner_gesamtdaten_hybrid.py`**: Führt die hybride NER-Extraktion auf dem Gesamtdatensatz aus.
+* **`apply_hybrid_ner_pipeline.py`**: Führt die hybride NER-Pipeline auf dem Gesamtdatensatz aus.
+* **`compare_ner_libraries.ipynb`**: Vergleich der NER-Libraries spaCy, stanza, flair.
+* **`compare_spacy_pipelines.ipynb`**: Vergleicht die verschiedenen spaCy NER-Pipelines.
+* **`continue_training_spacy_model.py`**: Setzt das Training ausgehend vom ersten Modellstand fort (Das zweite Modell wurde in der Arbeit nicht genutzt, da es schlechter bei der Evaluation abschnitt als das ursprüngliche Modell (v1))
 
 ### `data/`
 * **`input/iconographiques_fr.jsonl`**: Eingabedatensatz für die NER-Verarbeitung.
-* **`input/test_datei_entity_bearbeitung.jsonl`**: Beispieldatensatz zur Testung der Funkionalität des Entitäten-Bearbeitungsskripts `entity_bearbeitung.ipynb` mit dem der Goldstandard erstellt worden ist. 
-* **`output/extrahierte_entitaeten_hybrid_geo_mat.csv`**: Ausgabe der hybriden Extraktion mit Entitäten (basierend auf dem `thesaurus_MAT_LOC.jsonl` und dem Modell V1).
+* **`output/extracted_entities_hybrid_geo_mat.csv`**: Ausgabe der hybriden Extraktion mit Entitäten (basierend auf dem `thesaurus_MAT_LOC.jsonl` und dem Modell V1).
 
 ### `cleaning/`
 * **`cleaning_ner.py`**: Bereinigt und normalisiert die extrahierten NER-Ergebnisse.
-* **`ner_ergebnisse_CLEANED.csv`**: Bereinigte Ergebnistabelle nach der Nachbearbeitung.
+* **`ner_results_cleaned.csv`**: Bereinigte Ergebnistabelle nach der Nachbearbeitung.
 
 #### Aufbau der Eingabedatei `iconographiques_fr.jsonl`
 

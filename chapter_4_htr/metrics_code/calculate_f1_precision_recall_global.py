@@ -3,11 +3,16 @@
 Skript für die Berechnung von Precision, Recall, F1-Score & Ditto-Zeichen
 ================================================================================
 
+KONTEXT: Code zugehörig zur Masterarbeit: "Das inventarisierte Gedächtnis: Ein Digital-Humanities-Workflow zur automatisierten Erschließung musealer Metadaten am Beispiel des „Catalogue des Photographies“ (1940–1966)" (Digital Humanities, Universität Trier)
+AUTORIN: Rebecca Daniel
+
+BESCHREIBUNG:
 Dieses Skript liest dreiteilig CSV-Dateien ein und berechnet die Metriken Precision, Recall und deren hamonisches Mittel, den F1-Score pro Seite und global für die gesamte Stichprobe. Zusätzlich werden Anführungszeichen normalisiert und gezählt.
 
-Voraussetzungen:
+SYSTEMVORAUSSETZUNGEN & DATEIEN
 - Installation von Pandas (https://pypi.org/project/pandas/, pip install pandas)
-- Die CSV-Dateien (metrics_data/csvs) müssen im gleichen Ordner wie das Skript liegen
+- weitere Bibliotheken standardmäßig in Python enthalten
+- Eingabedateien (metrics_data/csvs) im gleichen Verzeichnis
 
 '''
 
@@ -20,7 +25,7 @@ import pandas as pd
 
 # --- KONFIGURATION DER DATEINAMEN & TRENNZEICHEN ---
 GT_SUFFIX = "_gt.csv"          # Ground Truth
-RAW_SUFFIX = "_roh.csv"        # Roh-HTR 
+RAW_SUFFIX = "_raw.csv"        # Roh-HTR 
 POST_SUFFIX = "-cleaned.csv"   # Post-Processed (Dittos bereinigt)
 
 GT_SEP = ";"                   # Trennzeichen Ground Truth
