@@ -82,10 +82,10 @@ archives_iconographiques/
 
 Der Gesamtprozess gliedert sich in vier aufeinander aufbauende Phasen:
 
-1. **HTR-Transkription & Evaluation (`Kapitel4_Transkription`):** Aufbereitung der mit Transkribus erzeugten und in OpenRefine vorbereinigten Inventardaten; Evaluation der Rohtranskription gegen manuell erstellte Ground-Truth-Seiten.
-2. **Ditto-Bereinigung (`Kapitel5_DittoTool`):** Semi-Automatisierte Korrektur und Auflösung der Ditto-Zeichen mit anschließender Evaluation.
-3. **Hybride NER & Normalisierung (`Kapitel6_NER`):** Kombination eines regelbasierten `EntityRuler` (GeoNames-Gazetteer & Material-/Ort-Thesaurus) mit einem auf dem Goldstandard fine-getunten französischen spaCy-Modell, gefolgt von einer Bereinigung und Normalisierung der Entitäten.
-4. **Netzwerk- und Geovisualisierung (`Kapitel7_Gephi_Viz`):** Berechnung von Kookurrenz-Netzwerken (Mindestgewicht `weight >= 3`) für Gephi sowie Geokodierung der Ortsentitäten für Kartenvisualisierungen in Kepler.gl.
+1. **HTR-Transkription & Evaluation (`chapter_4_htr`):** Aufbereitung der mit Transkribus erzeugten und in OpenRefine vorbereinigten Inventardaten; Evaluation der Rohtranskription gegen manuell erstellte Ground-Truth-Seiten.
+2. **Ditto-Bereinigung (`chapter_5_ditto-tool`):** Semi-Automatisierte Korrektur und Auflösung der Ditto-Zeichen mit anschließender Evaluation.
+3. **Hybride NER & Normalisierung (`chapter_6_ner`):** Kombination eines regelbasierten `EntityRuler` (GeoNames-Gazetteer & Material-/Ort-Thesaurus) mit einem auf dem Goldstandard fine-getunten französischen spaCy-Modell, gefolgt von einer Bereinigung und Normalisierung der Entitäten.
+4. **Netzwerk- und Geovisualisierung (`chapter_7_visualization`):** Berechnung von Kookurrenz-Netzwerken (Mindestgewicht `weight >= 3`) für Gephi sowie Geokodierung der Ortsentitäten für Kartenvisualisierungen in Kepler.gl.
 
 ---
 
