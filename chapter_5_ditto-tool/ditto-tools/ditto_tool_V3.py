@@ -13,7 +13,7 @@ Die Auswahlmöglichkeiten des Programms werden über die Tastatur gesteuert ("[r
 
 
 SYSTEMVORAUSSETZUNGEN & DATEIEN
-- Python 3.x 
+- Python 3.x (entwickelt und getestet unter Python 3.12)
 - Installation von pandas (https://pypi.org/project/pandas/, pip install pandas)
 - weitere Bibliotheken standardmäßig in Python enthalten
 - Eingabedatei (ORIGINAL_FILE; im selben Verzeichnis)
@@ -216,8 +216,8 @@ def check_and_replace(df, indices, start_index=0):
 
 
 def main():
-    ORIGINAL_FILE = "table_cleaning1.csv"
-    WORK_FILE = "table_leading_carry-along_cleaned.csv"
+    WORK_FILE = "data_catalogue_des_photographies_redacted_cleaned.csv" 
+    ORIGINAL_FILE = "data_catalogue_des_photographies_redacted.csv"
 
     # Load correct file
     if os.path.exists(WORK_FILE):

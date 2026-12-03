@@ -10,6 +10,7 @@ BESCHREIBUNG:
 Dieses Skript liest dreiteilig CSV-Dateien ein und berechnet die Metriken Precision, Recall und deren hamonisches Mittel, den F1-Score pro Seite und global für die gesamte Stichprobe. Zusätzlich werden Anführungszeichen normalisiert und gezählt.
 
 SYSTEMVORAUSSETZUNGEN & DATEIEN
+- Python 3.x (entwickelt und getestet unter Python 3.12)
 - Installation von Pandas (https://pypi.org/project/pandas/, pip install pandas)
 - weitere Bibliotheken standardmäßig in Python enthalten
 - Eingabedateien (metrics_data/csvs) im gleichen Verzeichnis

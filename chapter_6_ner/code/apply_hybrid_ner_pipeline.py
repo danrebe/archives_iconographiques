@@ -11,7 +11,7 @@ Dieses Skript führt die Named Entity Recognition (NER) auf den Gesamtdatensatz 
 
 
 SYSTEMVORAUSSETZUNGEN & DATEIEN
-- Python 3.x 
+- Python 3.x (entwickelt und getestet unter Python 3.12)
 - Installation von pandas (https://pypi.org/project/pandas/, pip install pandas)
 - Installation von spacy (https://pypi.org/project/spacy/, pip install spacy) und französischem Sprachmodell "fr_core_news_sm"
 - weitere Bibliotheken standardmäßig in Python enthalten

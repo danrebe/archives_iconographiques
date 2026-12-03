@@ -9,12 +9,12 @@ BESCHREIBUNG:
 Dieses Skript setzt das Training eines bestehenden spaCy-NER-Modells fort (`./output_model_v1/model-best`) und trainiert es über 10 Epochen auf den kombinierten Trainingsdaten (`train_combined.spacy`) weiter. Das Ergebnis wird unter `./output_model_v2` gespeichert.
 
 SYSTEMVORAUSSETZUNGEN & DATEIEN:
-- Python 3.x
+- Python 3.x (entwickelt und getestet unter Python 3.12)
 - Installation von spacy (https://pypi.org/project/spacy/, pip install spacy)
 - Standardbibliotheken: random (in Python enthalten)
-- Eingabemodell: ./output_model_v1/model-best
-- Trainingsdatensatz: train_combined.spacy (im Arbeitsverzeichnis)
-- Generiertes Modell: ./output_model_v2
+- Eingabemodell: ./output_model_v1/model-best (chapter_6_ner/models/output_model_v1/model-best)
+- Trainingsdatensatz: train_combined.spacy (im Arbeitsverzeichnis; chapter_6_ner/train_test/train_combined.spacy)
+- Generiertes Modell: ./output_model_v2 
 """
 
 import spacy

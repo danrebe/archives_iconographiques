@@ -12,7 +12,7 @@ Es verarbeitet sowohl führende Dittos (Leading Dittos) als auch Dittos innerhal
 
 
 SYSTEMVORAUSSETZUNGEN & DATEIEN
-- Python 3.x 
+- Python 3.x (entwickelt und getestet unter Python 3.12)
 - Installation von pandas (https://pypi.org/project/pandas/, pip install pandas)
 - weitere Bibliotheken standardmäßig in Python enthalten
 - Eingabedatei (ORIGINAL_FILE; im selben Verzeichnis)
@@ -39,8 +39,8 @@ import re
 # ----------------------------
 # Konfiguration
 # ----------------------------
-ORIGINAL_FILE = "Iconographiques-Vers6.csv"
-WORK_FILE = "Test_MA3.csv"
+WORK_FILE = "data_catalogue_des_photographies_redacted_cleaned.csv" 
+ORIGINAL_FILE = "data_catalogue_des_photographies_redacted.csv"
 PROGRESS_FILE = "progress.json"
 
 DITTO_CHARS = '"„”′'

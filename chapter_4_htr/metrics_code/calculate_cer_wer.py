@@ -6,6 +6,7 @@ Skript für die Berechnung von Word Error Rate (WER) und Character Error Rate (C
 Dieses Skript liest JSON-Dateien ein, die einmal die Ergebnisse von OCR-Texterkennung und deren Goldstandard (Ground Truth) sowie eine bereinigte Version der Texte (in der falsch erkannte Dittos bereinigt wurden) und Ground Truth enthalten, und berechnet daraus die Fehlerraten WER und CER mithilfe der Python-Bibliothek jiwer (https://pypi.org/project/jiwer/).
 
 Voraussetzungen:
+- Python 3.x (entwickelt und getestet unter Python 3.12)
 - Installation von jiwer (pip install jiwer)
 - JSON-Dateien müssen im gleichen Ordner wie dieses Skript liegen
 

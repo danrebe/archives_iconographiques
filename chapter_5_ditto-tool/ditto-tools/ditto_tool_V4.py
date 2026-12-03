@@ -11,7 +11,7 @@ Dieses Skript dient zur Ersetzung von Ditto-Zeichen zu Beginn einer Tabellezeile
 
 
 SYSTEMVORAUSSETZUNGEN & DATEIEN
-- Python 3.x 
+- Python 3.x (entwickelt und getestet unter Python 3.12)
 - Installation von pandas (https://pypi.org/project/pandas/, pip install pandas)
 - weitere Bibliotheken standardmäßig in Python enthalten
 - Eingabedatei (ORIGINAL_FILE; im selben Verzeichnis)
@@ -37,8 +37,8 @@ import re
 # ----------------------------
 # Konfiguration
 # ----------------------------
-ORIGINAL_FILE = "table_cleaning1.csv"
-WORK_FILE = "table_gui_V4.csv"
+WORK_FILE = "data_catalogue_des_photographies_redacted_cleaned.csv" 
+ORIGINAL_FILE = "data_catalogue_des_photographies_redacted.csv"
 PROGRESS_FILE = "progress.json"
 
 DITTO_CHARS = '"„”\'′'

@@ -9,7 +9,7 @@ BESCHREIBUNG:
 Dieses Skript bereinigt, normalisiert und validiert extrahierte NER-Ergebnisse basierend auf einer vorherigen manuellen Fehleranalyse
 
 SYSTEMVORAUSSETZUNGEN & DATEIEN
-- Python 3.x 
+- Python 3.x (entwickelt und getestet unter Python 3.12)
 - Installation von pandas (https://pypi.org/project/pandas/, pip install pandas)
 - weitere Bibliotheken standardmäßig in Python enthalten
 - Eingabedatei (INPUT_CSV; im selben Verzeichnis)

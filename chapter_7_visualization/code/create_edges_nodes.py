@@ -10,7 +10,7 @@ Dieses Skript berechnet aus den bereinigten NER-Ergebnissen (`ner_ergebnisse_CLE
 je normalisierter Entität (`Entität_Normalized`) als Knotenattribut berechnet und ungerichtete Kookurrenz-Kanten (`Type = indirected`) innerhalb derselben `Dokument_ID` ab einem Mindestgewicht von 3 (`weight >= 3`) exportiert.
 
 SYSTEMVORAUSSETZUNGEN & DATEIEN:
-- Python 3.x
+- Python 3.x (entwickelt und getestet unter Python 3.12)
 - Installation von pandas (https://pypi.org/project/pandas/, pip install pandas)
 - Standardbibliotheken: itertools (in Python enthalten)
 - Eingabedatei: cleaning\ner_ergebnisse_CLEANED_2410.csv (relativ zum Arbeitsverzeichnis)
