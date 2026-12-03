@@ -91,7 +91,7 @@ Der Gesamtprozess gliedert sich in vier aufeinander aufbauende Phasen:
 
 ## Systemvoraussetzungen und Installation
 
-Die Skripte wurden unter **Python 3.x** entwickelt. Genaue Hinweise zu benötigten Bibliotheken, Modellen und erwarteten Dateipfaden finden sich jeweils im Kopfbereich der einzelnen Skripte.
+Die Skripte wurden unter **Python 3.12** entwickelt. Genaue Hinweise zu benötigten Bibliotheken, Modellen und erwarteten Dateipfaden finden sich jeweils im Kopfbereich der einzelnen Skripte.
 
 Zentrale verwendete Python-Bibliotheken:
 * `pandas` (Datenverarbeitung und CSV/JSONL-Handling)
