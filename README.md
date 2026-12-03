@@ -34,7 +34,7 @@ archives_iconographiques/
 ├── .gitignore
 ├── LICENSE
 ├── README.md
-├── chapter_4_transcription/
+├── chapter_4_htr/
 │   ├── README.md
 │   ├── data_catalogue_des_photographies_redacted.csv
 │   ├── metrics_code/
@@ -60,19 +60,19 @@ archives_iconographiques/
 
 ### Kapitelübersicht
 
-1. **[`Kapitel4_Transkription/`](./Kapitel4_Transkription/README.md)**<br>
+1. **[`chapter_4_htr/`](./chapter_4_htr/README.md)**<br>
    *Transkription mittels HTR*<br>
    Enthält die vorbereitend bereinigte und aus Datenschutzgründen spaltenreduzierte Gesamttabelle des *Catalogue des Photographies* (`data_catalogue_des_photographies_redacted.csv`, 25.099 Einträge) sowie die Evaluationsskripte und zehn randomisiert ausgewählte Ground-Truth-Seiten zur Berechnung von CER, WER, Precision, Recall und F1-Score.
 
-2. **[`Kapitel5_DittoTool/`](./Kapitel5_DittoTool/README.md)**<br>
+2. **[`chapter_5_ditto-tool/`](./chapter_5_ditto-tool/README.md)**<br>
    *Weiterverarbeitung des HTR-Outputs („Das Ditto-Problem“)*<br>
    Umfasst die iterativen Python-Skripte (`ditto_tool_V1.py` bis `ditto_tool_V5_5.py`) zur Erkennung und Auflösung von Wiederholungszeichen (Ditto-Zeichen) sowie die zugehörigen Evaluationsskripte und Vergleichsdatensätze.
 
-3. **[`Kapitel6_NER/`](./Kapitel6_NER/README.md)**<br>
+3. **[`chapter_6_ner/`](./chapter_6_ner/README.md)**<br>
    *Analyse des Inventars mittels Named Entity Recognition (NER)*<br>
    Beinhaltet den annotierten Goldstandard, Trainings- und Testsplits, domänenspezifische Thesauri und Gazetteer (GeoNames, Material & Technik), die trainierten spaCy-Modelle (`output_model_v1`, `output_model_v2`), Skripte für den hybriden NER-Ansatz sowie die Nachbearbeitung der extrahierten Entitäten (`ner_ergebnisse_CLEANED.csv`).
 
-4. **[`Kapitel7_Gephi_Viz/`](./Kapitel7_Gephi_Viz/README.md)**<br>
+4. **[`chapter_7_visualization/`](./chapter_7_visualization/README.md)**<br>
    *Visualisierung der Ergebnisse*<br>
    Enthält das Skript zur Generierung der Kookurrenz-Netzwerkdaten (`erstellung_edges_nodes.py`), die exportierten Knoten- und Kantentabellen (`gephi_nodes_w3.csv`, `gephi_edges_w3.csv`), Geokoordinaten (`LOC_latLong.csv`) sowie die resultierenden Netzwerk- und Kartenvisualisierungen aus Gephi und Kepler.gl.
 
