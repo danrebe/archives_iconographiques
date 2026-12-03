@@ -15,7 +15,7 @@ Dieses Repository dokumentiert den gesamten technischen Workflow der Masterarbei
 
 ## Abstract
 
-Der *Catalogue des Photographies* bildet den Grundstock des fotografischen Archivs des *Musée national d'archéologie, d'histoire et d'art* (MNAHA) und verzeichnet chronologisch über 900 Seiten hinweg die eingegangenen Fotografien von 1940 bis 1966. Für die Museumsarbeit in Kuratierung, Dokumentation und Restaurierung sind diese Metadaten zwar zentral, lassen sich in der analogen Form aber kaum systematisch durchsuchen oder auswerten.
+Der *Catalogue des Photographies* bildet den Grundstock des fotografischen Archivs des *Musée national d'archéologie, d'histoire et d'art* (MNAHA) und verzeichnet chronologisch über 975 Seiten hinweg die eingegangenen Fotografien von 1940 bis 1966. Für die Museumsarbeit in Kuratierung, Dokumentation und Restaurierung sind diese Metadaten zwar zentral, lassen sich in der analogen Form aber kaum systematisch durchsuchen oder auswerten.
 
 Diese Masterarbeit entwickelt und evaluiert einen mehrstufigen Digital-Humanities-Workflow zur automatisierten Erschließung des Inventars und legt damit sowohl ein Arbeitsmittel für die Museumsarbeit als auch die Grundlage für eine künftige Datenbank und die langfristige Online-Zugänglichmachung der Bestände. Dazu werden drei Verarbeitungsschritte kombiniert:
 
@@ -68,11 +68,11 @@ archives_iconographiques/
 
 2. **[`Kapitel5_DittoTool/`](./Kapitel5_DittoTool/README.md)**<br>
    *Weiterverarbeitung des HTR-Outputs („Das Ditto-Problem“)*<br>
-   Umfasst die iterativen Python-Skripte (`ditto_tool_V1.py` bis `ditto_tool_V5_5.py`) zur Erkennung und Auflösung falsch transkribierter Unterführungszeichen (Ditto-Zeichen) sowie die zugehörigen Evaluationsskripte und Vergleichsdatensätze.
+   Umfasst die iterativen Python-Skripte (`ditto_tool_V1.py` bis `ditto_tool_V5_5.py`) zur Erkennung und Auflösung von Wiederholungszeichen (Ditto-Zeichen) sowie die zugehörigen Evaluationsskripte und Vergleichsdatensätze.
 
 3. **[`Kapitel6_NER/`](./Kapitel6_NER/README.md)**<br>
    *Analyse des Inventars mittels Named Entity Recognition (NER)*<br>
-   Beinhaltet den annotierten Goldstandard, Trainings- und Testsplits, domänenspezifische Thesauri und Gazetteer (GeoNames, Materialien & Techniken), die trainierten spaCy-Modelle (`output_model_v1`, `output_model_v2`), Skripte für den hybriden NER-Ansatz sowie die Nachbearbeitung der extrahierten Entitäten (`ner_ergebnisse_CLEANED.csv`).
+   Beinhaltet den annotierten Goldstandard, Trainings- und Testsplits, domänenspezifische Thesauri und Gazetteer (GeoNames, Material & Technik), die trainierten spaCy-Modelle (`output_model_v1`, `output_model_v2`), Skripte für den hybriden NER-Ansatz sowie die Nachbearbeitung der extrahierten Entitäten (`ner_ergebnisse_CLEANED.csv`).
 
 4. **[`Kapitel7_Gephi_Viz/`](./Kapitel7_Gephi_Viz/README.md)**<br>
    *Visualisierung der Ergebnisse*<br>
@@ -85,7 +85,7 @@ archives_iconographiques/
 Der Gesamtprozess gliedert sich in vier aufeinander aufbauende Phasen:
 
 1. **HTR-Transkription & Evaluation (`Kapitel4_Transkription`):** Aufbereitung der mit Transkribus erzeugten und in OpenRefine vorbereinigten Inventardaten; Evaluation der Rohtranskription gegen manuell erstellte Ground-Truth-Seiten.
-2. **Ditto-Bereinigung (`Kapitel5_DittoTool`):** Automatisierte Korrektur und Auflösung fehlerhafter Ditto-Erkennungen mit anschließender Re-Evaluation (CER/WER und Precision/Recall/F1).
+2. **Ditto-Bereinigung (`Kapitel5_DittoTool`):** Semi-Automatisierte Korrektur und Auflösung der Ditto-Zeichen mit anschließender Evaluation.
 3. **Hybride NER & Normalisierung (`Kapitel6_NER`):** Kombination eines regelbasierten `EntityRuler` (GeoNames-Gazetteer & Material-/Ort-Thesaurus) mit einem auf dem Goldstandard fine-getunten französischen spaCy-Modell, gefolgt von einer Bereinigung und Normalisierung der Entitäten.
 4. **Netzwerk- und Geovisualisierung (`Kapitel7_Gephi_Viz`):** Berechnung von Kookurrenz-Netzwerken (Mindestgewicht `weight >= 3`) für Gephi sowie Geokodierung der Ortsentitäten für Kartenvisualisierungen in Kepler.gl.
 
